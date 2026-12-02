@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Research Note &amp; Blog · Xiaoting FU</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <link rel="shortcut icon" href="favicon.png">
+  <link rel="stylesheet" href="css/notes.css">
+</head>
+<body>
+
+  <nav class="site-nav" aria-label="Primary Navigation">
+    <div class="site-nav-inner">
+      <ul>
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#portfolio">research</a></li>
+        <li><a href="index.html#publication">publication</a></li>
+        <li class="current"><a href="notes.html">Research note &amp; blog</a></li>
+        <li><a href="index.html#resume">CV</a></li>
+        <li><a href="index.html#about">outreach(科普)</a></li>
+        <li><a href="index.html#testimonials">as a photographer</a></li>
+      </ul>
+
+      <div class="lang-switch" aria-label="Language switcher">
+        <a href="notes.html" class="active" aria-current="page">English</a>
+        <span class="lang-sep">/</span>
+        <a href="notes-zh.html" lang="zh-CN">中文</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="page-hero-inner">
+      <div>
+        <div class="page-hero-eyebrow">Xiaoting FU · Purple Mountain Observatory</div>
+        <h1>Research Note &amp; Blog</h1>
+        <p class="page-hero-sub">Conference minutes, technical research notes, and informal essays.</p>
+      </div>
+    </div>
+  </header>
+
+  <div class="workspace">
+    <aside class="cat-sidebar" aria-label="Categories">
+      <h2 class="cat-sidebar-title">Categories</h2>
+      <ul class="cat-list">
+        <li>
+          <button type="button" class="cat-btn active" data-target="conference-note">
+            <span>Conference Note</span>
+            <span class="cat-count">1</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="cat-btn" data-target="research-note">
+            <span>Research Note</span>
+            <span class="cat-count">0</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="cat-btn" data-target="blog">
+            <span>Blog</span>
+            <span class="cat-count">0</span>
+          </button>
+        </li>
+      </ul>
+    </aside>
+
+    <main>
+      <!-- Category 1: Conference Note -->
+      <section id="conference-note" class="cat-panel active" aria-labelledby="cat-conf-heading">
+        <div class="panel-header">
+          <h2 id="cat-conf-heading">Conference Note</h2>
+          <span class="panel-desc">Workshops &amp; scientific discussion summaries</span>
+        </div>
+
+        <div class="entry-list">
+          <details class="entry-card">
+            <summary>
+              <div class="entry-head">
+                <div class="entry-meta-row">
+                  <span class="entry-date">2026-Nov</span>
+                  <span class="entry-place">Purple Mountain Observatory, Nanjing</span>
+                </div>
+                <span class="entry-title">Stellar Population Studies and Scientific Opportunities with CSST (2026-Nov)</span>
+              </div>
+              <span class="entry-chevron" aria-hidden="true">&#9662;</span>
+            </summary>
+            <div class="entry-body">
+              <p class="entry-subnote">Nov. 10–11, 2026 · 10 invited talks and open discussions on stellar evolution, population synthesis, and CSST preparations.</p>
+              <div class="entry-actions">
+                <a class="pill-btn" href="conferences/2026_pmo_csst_sp/csst_ssp_pmo_minutes.html" lang="zh-CN">会议纪要（中文）</a>
+                <a class="pill-btn is-placeholder" href="#" aria-disabled="true" onclick="return false;" title="English version coming soon">
+                  <span>Workshop Minutes (English)</span>
+                  <span class="pill-tag">Coming soon</span>
+                </a>
+              </div>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- Category 2: Research Note -->
+      <section id="research-note" class="cat-panel" aria-labelledby="cat-res-heading">
+        <div class="panel-header">
+          <h2 id="cat-res-heading">Research Note</h2>
+          <span class="panel-desc">Working notes &amp; technical memos</span>
+        </div>
+        <div class="empty-state">
+          <strong>Coming Soon</strong>
+          Research notes on stellar evolution, PARSEC modeling, and CSST preparations will be posted here.
+        </div>
+      </section>
+
+      <!-- Category 3: Blog -->
+      <section id="blog" class="cat-panel" aria-labelledby="cat-blog-heading">
+        <div class="panel-header">
+          <h2 id="cat-blog-heading">Blog</h2>
+          <span class="panel-desc">Reflections on science, academia &amp; life</span>
+        </div>
+        <div class="empty-state">
+          <strong>Coming Soon</strong>
+          Blog posts and informal essays will appear here soon.
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <span><a href="index.html">&larr; Back to Home</a></span>
+    <span>Xiaoting FU &middot; Purple Mountain Observatory, CAS</span>
+  </footer>
+
+  <script>
+    (function () {
+      var buttons = Array.prototype.slice.call(document.querySelectorAll('.cat-btn'));
+      var panels = Array.prototype.slice.call(document.querySelectorAll('.cat-panel'));
+
+      function activate(id) {
+        var matched = panels.some(function (p) { return p.id === id; });
+        if (!matched) return;
+        buttons.forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-target') === id);
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('active', p.id === id);
+        });
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = btn.getAttribute('data-target');
+          activate(target);
+          if (history.replaceState) {
+            history.replaceState(null, '', '#' + target);
+          }
+        });
+      });
+
+      if (window.location.hash) {
+        activate(window.location.hash.slice(1));
+      }
+    })();
+  </script>
+</body>
+</html>
