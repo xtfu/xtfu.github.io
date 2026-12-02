@@ -1,0 +1,1666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workshop Minutes: Stellar Population Studies and Scientific Opportunities with CSST (Nov. 10–11, 2026)</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #ffffff;
+      --surface-tint: #f5f8fc;
+      --surface-header: #edf2f9;
+      --border: #d8e1ee;
+      --border-strong: #b6c6dc;
+      --navy: #001f4d;
+      --hero-bg: #395A79;
+      --navy-body: #0a254d;
+      --navy-muted: #466082;
+      --link: #1a4fa3;
+      --link-hover: #0e3575;
+      --link-bg: #eaf1fb;
+      --gold: #b08a2e;
+      --gold-soft: #fdf8eb;
+      --radius: 6px;
+      --max-w: 1260px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--navy-body);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: none;
+    }
+
+    a:hover, a:focus-visible {
+      color: var(--link-hover);
+      text-decoration: underline;
+    }
+
+    /* Header */
+    .hero {
+      background-color: var(--hero-bg);
+      color: #ffffff;
+      padding: 2.5rem 1.5rem 2rem;
+      border-bottom: 3px solid var(--gold);
+    }
+
+    .hero-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+    }
+
+    .hero-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 0.55rem;
+    }
+
+    .hero-label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #e6d39c;
+    }
+
+    .hero-links {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 0.84rem;
+    }
+
+    .hero-links a {
+      color: #e3ecf8;
+      padding: 0.16rem 0.55rem;
+      border-radius: 4px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background-color: rgba(255, 255, 255, 0.08);
+    }
+
+    .hero-links a:hover, .hero-links a:focus-visible {
+      background-color: rgba(255, 255, 255, 0.2);
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .hero h1 {
+      margin: 0 0 0.35rem;
+      font-size: clamp(1.45rem, 2.7vw, 2.05rem);
+      font-weight: 700;
+      line-height: 1.3;
+      color: #ffffff;
+    }
+
+    .hero-subtitle {
+      margin: 0 0 1.2rem;
+      font-size: clamp(0.92rem, 1.5vw, 1.05rem);
+      color: #d6e3f3;
+      font-weight: 400;
+    }
+
+    .meta-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.8rem;
+      font-size: 0.9rem;
+      color: #e3ecf8;
+      padding-top: 0.9rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .meta-item strong {
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    /* Sticky Navigation */
+    .toc-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: #ffffff;
+      border-bottom: 1px solid var(--border-strong);
+    }
+
+    .toc-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0.6rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.8rem;
+      flex-wrap: wrap;
+    }
+
+    .toc-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem 0.6rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+
+    .toc-links a {
+      display: inline-block;
+      padding: 0.24rem 0.58rem;
+      border-radius: 4px;
+      color: var(--navy);
+    }
+
+    .toc-links a:hover, .toc-links a:focus-visible {
+      background-color: var(--link-bg);
+      color: var(--link);
+      text-decoration: none;
+    }
+
+    .btn-ghost {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background-color: #ffffff;
+      color: var(--navy);
+      font-size: 0.82rem;
+      font-weight: 500;
+      padding: 0.28rem 0.72rem;
+      border-radius: 4px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .btn-ghost:hover, .btn-ghost:focus-visible {
+      border-color: var(--link);
+      color: var(--link);
+      background-color: var(--link-bg);
+    }
+
+    /* Main Layout */
+    main {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+      background-color: #ffffff;
+    }
+
+    section {
+      margin-bottom: 3rem;
+      scroll-margin-top: 4.5rem;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      border-bottom: 2px solid var(--navy);
+      padding-bottom: 0.45rem;
+      margin: 0 0 1.25rem;
+    }
+
+    .section-heading h2 {
+      margin: 0;
+      font-size: 1.35rem;
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    .section-tag {
+      font-size: 0.82rem;
+      color: var(--navy-muted);
+      font-weight: 500;
+    }
+
+    /* Summary Card */
+    .summary-card {
+      background-color: #ffffff;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: var(--radius);
+      padding: 1.4rem 1.65rem;
+    }
+
+    .summary-card p {
+      margin: 0 0 0.85rem;
+      color: var(--navy-body);
+      text-align: justify;
+    }
+
+    .summary-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.85rem;
+      margin: 1.2rem 0 0;
+    }
+
+    .kpi-box {
+      background-color: var(--surface-tint);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 0.8rem 0.95rem;
+    }
+
+    .kpi-box .kpi-label {
+      font-size: 0.78rem;
+      color: var(--navy-muted);
+      font-weight: 600;
+      margin-bottom: 0.2rem;
+    }
+
+    .kpi-box .kpi-val {
+      font-size: 0.91rem;
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1.45;
+    }
+
+    /* Inline Cross-Reference Links */
+    .ref-link {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--link);
+      background-color: var(--link-bg);
+      border: 1px solid #c9dbf5;
+      border-radius: 3px;
+      padding: 0.02rem 0.36rem;
+      margin-left: 0.22rem;
+      vertical-align: baseline;
+      white-space: nowrap;
+    }
+
+    .ref-link:hover, .ref-link:focus-visible {
+      background-color: var(--navy);
+      border-color: var(--navy);
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .back-link {
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--navy-muted);
+      padding: 0.16rem 0.5rem;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+
+    .back-link:hover, .back-link:focus-visible {
+      color: var(--link);
+      border-color: var(--link);
+      background-color: var(--link-bg);
+      text-decoration: none;
+    }
+
+    /* Group Photo */
+    .photo-quote {
+      margin: -0.35rem 0 0.9rem;
+      font-size: 0.92rem;
+      font-style: italic;
+      color: var(--navy-muted);
+    }
+
+    .photo-card {
+      margin: 0;
+      background-color: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem;
+    }
+
+    .photo-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+    }
+
+    .photo-card figcaption {
+      margin-top: 0.7rem;
+      font-size: 0.88rem;
+      color: var(--navy-muted);
+      text-align: center;
+    }
+
+    /* Synthesis Table */
+    .table-note {
+      font-size: 0.86rem;
+      color: var(--navy-muted);
+      margin: -0.5rem 0 0.9rem;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      background-color: #ffffff;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .matrix-table {
+      width: 100%;
+      min-width: 1100px;
+      border-collapse: collapse;
+      font-size: 0.86rem;
+      line-height: 1.58;
+    }
+
+    .matrix-table thead th {
+      background-color: var(--navy);
+      color: #ffffff;
+      text-align: left;
+      font-weight: 600;
+      padding: 0.8rem 0.85rem;
+      border-bottom: 2px solid var(--gold);
+      border-right: 1px solid rgba(255, 255, 255, 0.14);
+      vertical-align: bottom;
+    }
+
+    .matrix-table thead th:last-child {
+      border-right: none;
+    }
+
+    .matrix-table tbody td {
+      padding: 0.85rem;
+      border-bottom: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--navy-body);
+      background-color: #ffffff;
+    }
+
+    .matrix-table tbody td:last-child {
+      border-right: none;
+    }
+
+    .matrix-table tbody tr:nth-child(even) td {
+      background-color: var(--surface-tint);
+    }
+
+    .matrix-table tbody td:first-child {
+      font-weight: 700;
+      color: var(--navy);
+      width: 15%;
+      background-color: var(--surface-header);
+    }
+
+    .matrix-table .participants {
+      display: block;
+      margin-top: 0.3rem;
+      font-size: 0.79rem;
+      font-weight: 400;
+      color: var(--navy-muted);
+    }
+
+    .matrix-table .row-refs {
+      margin-top: 0.45rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem;
+    }
+
+    .matrix-table .row-refs .ref-link {
+      margin-left: 0;
+    }
+
+    .matrix-table ul {
+      margin: 0;
+      padding-left: 1.08rem;
+    }
+
+    .matrix-table li {
+      margin-bottom: 0.4rem;
+    }
+
+    .matrix-table li:last-child {
+      margin-bottom: 0;
+    }
+
+    .no-demand {
+      color: var(--navy-muted);
+    }
+
+    /* Session Banner & Talk Cards */
+    .session-banner {
+      background-color: var(--surface-header);
+      border: 1px solid var(--border-strong);
+      border-left: 4px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 0.8rem 1.2rem;
+      margin-bottom: 1.2rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      scroll-margin-top: 4.5rem;
+    }
+
+    .session-banner h3 {
+      margin: 0;
+      font-size: 1.08rem;
+      color: var(--navy);
+    }
+
+    .session-meta {
+      font-size: 0.84rem;
+      color: var(--navy-muted);
+    }
+
+    .talk-card {
+      background-color: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.35rem 1.55rem;
+      margin-bottom: 1.35rem;
+      scroll-margin-top: 4.5rem;
+    }
+
+    .talk-card:target,
+    .qa-item:target,
+    .note-box:target,
+    .session-banner:target {
+      outline: 2px solid var(--gold);
+      background-color: var(--gold-soft);
+      transition: background-color 0.35s ease;
+    }
+
+    .talk-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.5rem 1rem;
+      padding-bottom: 0.8rem;
+      margin-bottom: 0.95rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .talk-title {
+      margin: 0;
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.4;
+    }
+
+    .talk-speaker {
+      margin: 0.28rem 0 0;
+      font-size: 0.9rem;
+      color: var(--navy-muted);
+    }
+
+    .talk-speaker strong {
+      color: var(--navy);
+    }
+
+    .talk-header-right {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-shrink: 0;
+    }
+
+    .talk-pill {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 0.18rem 0.6rem;
+      border-radius: 4px;
+      background-color: var(--navy);
+      color: #ffffff;
+      white-space: nowrap;
+    }
+
+    .talk-card h4 {
+      margin: 0.95rem 0 0.45rem;
+      font-size: 0.96rem;
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    .talk-card p {
+      margin: 0 0 0.72rem;
+      color: var(--navy-body);
+      font-size: 0.94rem;
+      text-align: justify;
+    }
+
+    .talk-card ul {
+      margin: 0.3rem 0 0.8rem;
+      padding-left: 1.25rem;
+      color: var(--navy-body);
+      font-size: 0.94rem;
+    }
+
+    .talk-card li {
+      margin-bottom: 0.45rem;
+    }
+
+    /* Collapsible Q&A */
+    details.qa-block {
+      margin-top: 0.95rem;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      background-color: #ffffff;
+      scroll-margin-top: 4.5rem;
+    }
+
+    details.qa-block summary {
+      cursor: pointer;
+      padding: 0.65rem 1rem;
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--navy);
+      background-color: var(--surface-tint);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      user-select: none;
+    }
+
+    details.qa-block summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.qa-block summary::after {
+      content: "Collapse";
+      font-size: 0.78rem;
+      color: var(--navy-muted);
+      font-weight: 500;
+    }
+
+    details.qa-block:not([open]) summary::after {
+      content: "Expand";
+    }
+
+    .qa-content {
+      padding: 0.9rem 1.1rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .qa-item {
+      margin-bottom: 0.8rem;
+      padding: 0.45rem 0.55rem 0.8rem;
+      border-bottom: 1px dashed var(--border-strong);
+      border-radius: 4px;
+      scroll-margin-top: 4.5rem;
+    }
+
+    .qa-item:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0.3rem;
+      border-bottom: none;
+    }
+
+    .qa-q {
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 0.3rem;
+      font-size: 0.92rem;
+    }
+
+    .qa-a {
+      color: var(--navy-body);
+      font-size: 0.91rem;
+      margin: 0;
+      text-align: justify;
+    }
+
+    .note-box {
+      background-color: var(--surface-tint);
+      border: 1px solid var(--border-strong);
+      border-left: 4px solid var(--link);
+      border-radius: var(--radius);
+      padding: 0.95rem 1.2rem;
+      margin-top: 0.9rem;
+      font-size: 0.93rem;
+      color: var(--navy-body);
+      scroll-margin-top: 4.5rem;
+    }
+
+    .note-box strong {
+      color: var(--navy);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86em;
+      padding: 0.08rem 0.3rem;
+      border-radius: 3px;
+      background-color: var(--surface-tint);
+      border: 1px solid var(--border);
+      color: var(--navy);
+    }
+
+    footer {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 1.4rem 1.5rem 2.8rem;
+      border-top: 1px solid var(--border-strong);
+      font-size: 0.84rem;
+      color: var(--navy-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    @media (max-width: 720px) {
+      .hero {
+        padding: 1.8rem 1rem 1.5rem;
+      }
+      main {
+        padding: 1.25rem 1rem 2.5rem;
+      }
+      .talk-card, .summary-card {
+        padding: 1rem 1rem;
+      }
+      .toc-inner {
+        padding: 0.55rem 1rem;
+      }
+    }
+
+    @media print {
+      .toc-nav, .back-link, .hero-links {
+        display: none !important;
+      }
+      body {
+        background: #ffffff;
+        color: #001f4d;
+        font-size: 10.5pt;
+      }
+      .hero {
+        background: #395A79 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .talk-card, .summary-card, .table-wrap {
+        break-inside: avoid;
+      }
+      .matrix-table {
+        min-width: 0;
+        font-size: 8.5pt;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-top-row">
+        <div class="hero-label">CSST Stellar Population Workshop · PMO 2026</div>
+        <div class="hero-links">
+          <a href="../../notes.html">&larr; Research Note &amp; Blog</a>
+          <a href="csst_ssp_pmo_minutes.html" lang="zh-CN">中文版本</a>
+        </div>
+      </div>
+      <h1>Workshop Minutes: Stellar Population Studies and Scientific Opportunities with CSST</h1>
+      <p class="hero-subtitle">“恒星星族研究与 CSST 科学机遇”学术研讨会会议纪要</p>
+      <div class="meta-grid">
+        <div class="meta-item"><strong>Dates:</strong> November 10–11, 2026</div>
+        <div class="meta-item"><strong>Venue:</strong> Room 3-402, Purple Mountain Observatory (PMO), CAS, Nanjing</div>
+        <div class="meta-item"><strong>Conveners &amp; Chair:</strong> Xiaoting Fu (PMO), Licai Deng (NAOC), Chao Liu (NAOC)</div>
+        <div class="meta-item"><strong>Program:</strong> 10 Invited Talks &amp; Open Discussion Sessions</div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="toc-nav" aria-label="Page Navigation">
+    <div class="toc-inner">
+      <ul class="toc-links">
+        <li><a href="#summary">Overview</a></li>
+        <li><a href="#group-photo">Group Photo</a></li>
+        <li><a href="#matrix">Synthesis Matrix</a></li>
+        <li><a href="#day1-am">Nov 10 AM</a></li>
+        <li><a href="#day1-pm">Nov 10 PM</a></li>
+        <li><a href="#day2-am">Nov 11 AM</a></li>
+        <li><a href="#day2-pm">Nov 11 PM &amp; Closing</a></li>
+      </ul>
+      <div>
+        <button type="button" class="btn-ghost" id="toggle-all-qa">Collapse All Discussions</button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- I. Overview -->
+    <section id="summary" aria-labelledby="summary-title">
+      <div class="section-heading">
+        <h2 id="summary-title">1. Workshop Overview</h2>
+        <span class="section-tag">November 10–11, 2026 · Purple Mountain Observatory</span>
+      </div>
+
+      <div class="summary-card">
+        <p>On November 10–11, 2026, the workshop <em>"Stellar Population Studies and Scientific Opportunities with CSST"</em> was held at the Purple Mountain Observatory (PMO), Chinese Academy of Sciences. The workshop was co-convened by <strong>Xiaoting Fu</strong> (PMO), <strong>Licai Deng</strong> (NAOC), and <strong>Chao Liu</strong> (NAOC), and chaired by Xiaoting Fu (<a href="#opening">Opening Address</a>). Taking advantage of the visit to PMO by <strong>Prof. Alessandro Bressan</strong> (SISSA, CAS PIFI Visiting Professor and Distinguished Consultant to the CSST Joint Science Center), the meeting brought together domestic researchers in stellar evolution and stellar population synthesis (SPS) to conduct 10 invited talks and structured open discussions centered on theoretical stellar population models, survey simulations, and data-analysis methodologies for the China Space Station Survey Telescope (CSST).</p>
+
+        <p>Combining a wide field of view, high spatial image quality, and broad wavelength coverage, CSST will carry out large-scale multi-band imaging and slitless spectroscopic surveys, providing crucial new datasets for stellar population studies—with unique potential for probing star formation histories (SFHs) and chemical enrichment histories in nearby resolved galaxies as well as the evolution of unresolved stellar populations across large galaxy samples. The two-day program spanned five core themes linking single/binary stellar physics to observations of the Milky Way and external galaxies: (1) <strong>stellar evolutionary grids, model atmospheres, and bolometric correction libraries</strong>, including Alessandro Bressan's <code>PARSEC</code> evolutionary models and panchromatic SPS framework (<a href="#talk-1">Talk 1</a>), Chao Liu's roadmap for AI-driven Stellar Atmosphere 2.0 and diffusion-based CMD emulators (<a href="#talk-2">Talk 2</a>), and Yang Chen's updates on <code>TRILEGAL</code>, <code>YBC/rYBC/zYBC</code>, and the <code>CSST MSC</code> (<a href="#talk-6">Talk 6</a>); (2) <strong>high-speed neural network surrogates</strong>, featuring Zhen Wan's 106-band <code>AISO 100</code> stellar population inference engine (<a href="#talk-9">Talk 9</a>); (3) <strong>end-to-end imaging simulations and resolved SFH recovery for nearby galaxies</strong>, including Jing Tang's <code>TNG50</code>-based CSST mock imaging (<a href="#talk-3">Talk 3</a>) and Yi Ren's near-infrared CMD-SFH studies of Local Group galaxies (<a href="#talk-7">Talk 7</a>); (4) <strong>CSST wide-field slitless spectroscopy, photometric SED/SFH inference, and the IMF in massive galaxies</strong>, covering Yunkun Han's <code>BayeSED3 + CESS</code> slitless simulations (<a href="#talk-4">Talk 4</a>), Zeyu Gao's simulation-informed SFH reconstruction and environmental quenching tests (<a href="#talk-8">Talk 8</a>), and Meng Gu's radial IMF measurements from the <code>MASSIVE</code> survey (<a href="#talk-5">Talk 5</a>); and (5) <strong>binary common-envelope evolution and transients</strong>, with Zhuo Chen's physical modeling of luminous red novae (LRNe) and blue-straggler merger channels (<a href="#talk-10">Talk 10</a>).</p>
+
+        <p>Guided by CSST's instrumental capabilities (<code>1.1 deg²</code> field of view, <code>~0.15"</code> spatial resolution, homogeneous multi-band imaging including <code>NUV/u</code>, <code>GU/GV/GI</code> wide-field slitless spectroscopy, and multi-epoch revisits) as well as its practical boundaries (<code>R ~ 200</code> slitless resolution, red cutoff near <code>~1 µm</code> in the <code>z</code> band, and <code>NUV</code> dust-modeling uncertainties), participants reached concrete consensus during the open discussions (see <a href="#day1-closing">Day 1 Synthesis Discussion</a> and <a href="#day2-closing">Closing Remarks</a>): on the theoretical and calibration side, nearby galaxies should serve as a common testbed to <strong>cross-validate resolved star-counting CMD fits against unresolved total-photon integrated SPS</strong> over the same sky regions (<a href="#talk-7-q7">Talk 7, Q7</a>), while systematically expanding underlying evolutionary libraries to include independent helium abundance (<code>Y</code>), <code>[α/Fe]</code> enhancement, and binary channels; on the survey-preparation side, existing end-to-end mocks should be used to quantitatively identify the minimal set of robust stellar population observables extractable at <code>R ~ 200</code>, and coordinated synergies should be established with <code>MUST/JUST</code>, <code>Euclid/Roman</code>, <code>WFST</code>, and <code>JWST/ELT</code> for high-resolution stellar absorption spectroscopy, near-infrared cool-dwarf constraints, and long-baseline time-domain monitoring.</p>
+
+        <div class="kpi-row">
+          <div class="kpi-box">
+            <div class="kpi-label">Program Format</div>
+            <div class="kpi-val">10 Invited Talks + 4 Extended Discussion Sessions</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-label">Physical Scales Covered</div>
+            <div class="kpi-val">Single/Binary Stars → Clusters &amp; Milky Way → Nearby Resolved Galaxies → High-z Galaxies</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-label">Key Theory &amp; Simulation Tools</div>
+            <div class="kpi-val"><code>PARSEC/YBC</code>, <code>TRILEGAL</code>, <code>AISO 100</code>, <code>TNG50 Mock</code>, <code>BayeSED3+CESS</code></div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-label">Synergistic Facilities Discussed</div>
+            <div class="kpi-val"><code>MUST/JUST</code>, <code>Euclid/Roman</code>, <code>WFST/LSST</code>, <code>JWST/ELT</code>, <code>M31 H I</code></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Group Photo -->
+    <section id="group-photo" aria-labelledby="group-photo-title">
+      <div class="section-heading">
+        <h2 id="group-photo-title">2. Workshop Group Photo</h2>
+        <span class="section-tag">November 10, 2026 · Purple Mountain Observatory, CAS</span>
+      </div>
+
+      <p class="photo-quote">“Penetrating billions of light-years to explore within and beyond the Milky Way, with aspirations soaring far above the clouds.” — Yuzhe Zhang (张钰哲)</p>
+
+      <figure class="photo-card">
+        <img src="group.png" alt="Group photo of participants at the CSST Stellar Population Workshop at Purple Mountain Observatory" loading="lazy">
+        <figcaption>Participants of the “Stellar Population Studies and Scientific Opportunities with CSST” Workshop at Purple Mountain Observatory</figcaption>
+      </figure>
+    </section>
+
+    <!-- 3. Synthesis Matrix -->
+    <section id="matrix" aria-labelledby="matrix-title">
+      <div class="section-heading">
+        <h2 id="matrix-title">3. Synthesis Matrix: Science &amp; Modeling Requirements for CSST Stellar Populations</h2>
+        <span class="section-tag">Compiled strictly from recorded talks &amp; floor discussions · Click tags to jump to sections</span>
+      </div>
+
+      <p class="table-note">This table summarizes only the talks and floor discussions documented in the workshop recordings.</p>
+
+      <div class="table-wrap" tabindex="0" role="region" aria-label="CSST Stellar Population Synthesis Matrix">
+        <table class="matrix-table">
+          <thead>
+            <tr>
+              <th scope="col">Research Theme<br>(Speakers / Discussants)</th>
+              <th scope="col">Scientific Value for CSST Stellar Populations</th>
+              <th scope="col">Existing Foundations</th>
+              <th scope="col">Stellar Population Model Requirements</th>
+              <th scope="col">Joint / Synergistic Observation Needs</th>
+              <th scope="col">Next Steps<br>(Explicitly Discussed at Workshop)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                1. Stellar Evolution Grids, Bolometric Corrections &amp; Galaxy Counts
+                <span class="participants">Alessandro Bressan, Yang Chen, Xiaoting Fu, Xianzhong Zheng, Jing Tang</span>
+                <div class="row-refs">
+                  <a class="ref-link" href="#talk-1">Talk 1</a>
+                  <a class="ref-link" href="#talk-6">Talk 6</a>
+                </div>
+              </td>
+              <td>
+                <ul>
+                  <li>Provides unified photometric calibration spanning Galactic single stars, star clusters, full <code>M31</code> disk/halo coverage (<code>1.1 deg²</code> FOV + multi-epoch proper motions, overcoming HST's small FOV and heterogeneous filters), and high-z lensed single stars (<code>zYBC</code>) <a class="ref-link" href="#talk-6">Talk 6</a><a class="ref-link" href="#talk-6-q1">Q1</a>.</li>
+                  <li>Uses CSST <code>NUV/u/g</code> imaging to isolate <strong>blue loop stars</strong> as high-time-resolution tracers of galaxy-wide star formation <a class="ref-link" href="#talk-6-q1">Talk 6·Q1</a>.</li>
+                  <li>Quantifies low-latitude Galactic crowding limits (<code>g ~ 24</code>) to inform survey strategy and foreground star rejection <a class="ref-link" href="#talk-6">Talk 6</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><code>PARSEC</code> (including Super-AGB tracks under computation with PMO), <code>COLIBRI</code>, <code>SEVN</code>, <code>GRASIL</code>, and <code>GalaPy</code> <a class="ref-link" href="#talk-1">Talk 1</a>.</li>
+                  <li><code>YBC</code>, rotational <code>rYBC</code>, and high-z <code>zYBC</code>, updated with the 2026 CSST 9-filter curves (<code>NUV,u,g,r,i,z,WB,WI,V</code>) and the all-sky <code>CSST MSC</code> catalog <a class="ref-link" href="#talk-6">Talk 6</a>.</li>
+                  <li>Calibrated against <code>Gaia</code> clusters (e.g., <code>47 Tuc</code>), 58 DDLEBs, and the white-dwarf IFMR <a class="ref-link" href="#talk-1">Talk 1</a><a class="ref-link" href="#talk-4-q1">Talk 4·Q1</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Integrate independent helium abundance (including PMO's helium-enriched stellar models) and wide-metallicity <code>[α/Fe]</code>-enhanced grids into <code>PARSEC + YBC</code> <a class="ref-link" href="#talk-1">Talk 1</a><a class="ref-link" href="#talk-6-q2">Talk 6·Q2</a>.</li>
+                  <li><strong>Expose stitched 1D theoretical stellar spectra <code>F_λ</code> from <code>YBC</code></strong> for direct IMF integration in galaxy SPS codes <a class="ref-link" href="#talk-6-q2">Talk 6·Q2</a>.</li>
+                  <li>Improve cool low-mass boundary conditions and molecular bands, blue-loop and blue-to-red supergiant ratios, massive binary sub-phase gaps, and molecular-cloud escape timescale (<code>t_esc</code>) modeling in CSST <code>NUV/u</code> <a class="ref-link" href="#talk-1">Talk 1</a><a class="ref-link" href="#talk-6-q1">Talk 6·Q1</a><a class="ref-link" href="#talk-6-tea">Coffee</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><strong>Joint analysis with <code>M31 H I</code> gas observations</strong>: pair full-galaxy CSST coverage of <code>M31</code> with newly discovered <code>H I</code> bubbles/cavities to study feedback and gas–star co-evolution <a class="ref-link" href="#talk-6-q1">Talk 6·Q1</a>.</li>
+                  <li class="no-demand">Note: <code>Gaia</code>, <code>HST</code>, and <code>JWST</code> serve primarily as existing calibration/reference datasets here; no new joint observing program was proposed in this track.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><strong>Yang Chen</strong>: Package the 1D stitched-spectrum output interface for <code>YBC</code> (with a methods paper) and update <code>CSST MSC</code> with finalized filter parameters <a class="ref-link" href="#talk-6-q2">Talk 6·Q2</a>.</li>
+                  <li><strong>Xiaoting Fu / PMO + Prof. Bressan</strong>: Integrate helium-enriched tracks, Super-AGB/EC-SNe grids, and <code>[α/Fe]</code>-enhanced <code>YBC</code> <a class="ref-link" href="#talk-1">Talk 1</a><a class="ref-link" href="#talk-6-q2">Talk 6·Q2</a>.</li>
+                  <li><strong>Jing Tang + Prof. Bressan</strong>: Refine blue-loop models and blue-to-red supergiant ratios <a class="ref-link" href="#talk-6-q1">Talk 6·Q1</a>.</li>
+                  <li>Test massive hot-star wind emission lines using CSST <code>NUV/u</code> and slitless spectra <a class="ref-link" href="#talk-6-q2">Talk 6·Q2</a>.</li>
+                </ul>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                2. Neural Network Surrogates &amp; AI Atmosphere / CMD Models
+                <span class="participants">Zhen Wan, Chao Liu, Xiaoting Fu, Alessandro Bressan, Participating Spectroscopists</span>
+                <div class="row-refs">
+                  <a class="ref-link" href="#talk-2">Talk 2</a>
+                  <a class="ref-link" href="#talk-9">Talk 9</a>
+                </div>
+              </td>
+              <td>
+                <ul>
+                  <li>Addresses the computational bottleneck of Bayesian MCMC parameter inference across CSST's 10-year <code>10–50 PB</code> volume (billions of stars and ~100 resolved galaxies within <code>&lt;20 Mpc</code>, reaching <code>~27 mag</code> within <code>4 Mpc</code>) <a class="ref-link" href="#talk-2">Talk 2</a><a class="ref-link" href="#talk-9">Talk 9</a>.</li>
+                  <li>Recovers clean CMDs and spatially coherent 2D dust extinction maps in heavily differentially reddened Galactic Center clusters via temperature-dependent non-linear extinction <a class="ref-link" href="#talk-9">Talk 9</a>.</li>
+                  <li>Probes stellar atmosphere physics in very-low-mass, giant/supergiant, extremely metal-poor massive stars, and anomalous spectroscopic residual stars <a class="ref-link" href="#talk-2-q2">Talk 2·Q2</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><code>AISO 100</code> Fourier-encoded neural surrogate (106 survey bands including CSST; <code>27,000+ eval/s</code> / <code>2.4 µs/star</code> on <code>A800</code> GPU; <code>~2–3 mmag</code> median residual; validated on <code>LMC</code> mocks, 22-band <code>HST</code> <code>ω Cen</code> vs. <code>MUSE</code>, and Galactic Center OCs with <code>R_V = 2.7</code>) <a class="ref-link" href="#talk-9">Talk 9</a>.</li>
+                  <li>Differentiable <code>Kurucz-N1</code>, AI <code>Li-like</code> atomic hypernetwork, and H–He micro-volume-element test (passed Kirchhoff law checks) <a class="ref-link" href="#talk-2">Talk 2</a>.</li>
+                  <li>Diffusion-model CMD emulator (validated on <code>HST M31</code> dwarfs) and time-dependent <code>M2M + chemical evolution</code> dynamical collaboration <a class="ref-link" href="#talk-2">Talk 2</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Verify fidelity of sharp physical features such as the <strong>RGB bump</strong> in <code>AISO 100</code> without over-smoothing <a class="ref-link" href="#talk-9-q3">Talk 9·Q3</a>.</li>
+                  <li>Test replacing <code>log(age)</code> with <code>log(remaining time)</code> to improve accuracy in fast late stages (He-flash, RGB tip, E-AGB) <a class="ref-link" href="#talk-9-q4">Talk 9·Q4</a>, and explore training directly on ~50 evolutionary tracks <a class="ref-link" href="#talk-9-q2">Talk 9·Q2</a>.</li>
+                  <li>Extend AI atomic calculations to <code>C, N, O</code> and pursue dual-surrogate 3D RHD+NLTE "grey-box" Atmosphere 2.0 (5–10 yr horizon) <a class="ref-link" href="#talk-2">Talk 2</a><a class="ref-link" href="#talk-2-q4">Q4</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li class="no-demand">No new cross-facility CSST joint observation program was proposed in this track (validation relies on existing archival <code>HST</code>, <code>MUSE</code>, and <code>LAMOST</code> spectra).</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><strong>Zhen Wan</strong>: Audit <code>RGB bump</code> sharpness, test <code>log(remaining time)</code> reparameterization, incorporate <code>[α/Fe]</code>, <code>Y</code>, and rotation grids, and explore track-based training <a class="ref-link" href="#talk-9-qa">Talk 9 Q&amp;A</a>.</li>
+                  <li><strong>Chao Liu's group</strong>: Add <code>Y</code> and <code>[α/Fe]</code> to the diffusion CMD emulator for nearby dwarf Bayesian tests; expand atomic AI to <code>C/N/O</code> and tackle challenging stellar parameter regimes and time-dependent dynamics <a class="ref-link" href="#talk-2-qa">Talk 2 Q&amp;A</a>.</li>
+                </ul>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                3. Crowded-Field End-to-End Imaging Mocks &amp; Photometric Benchmarks
+                <span class="participants">Jing Tang, Xiaoting Fu, Lizhi Xie, Zhiyu Zhang, Alessandro Bressan</span>
+                <div class="row-refs">
+                  <a class="ref-link" href="#talk-3">Talk 3</a>
+                </div>
+              </td>
+              <td>
+                <ul>
+                  <li>Evaluates systematic errors from central/spiral-arm stellar blending, unresolved diffuse background light, and 3D dust extinction on source extraction, forced PSF photometry, and SFH recovery for ~10,000 resolved galaxies within <code>~40 Mpc</code> in CSST's <code>17,500 deg²</code> main survey <a class="ref-link" href="#talk-3">Talk 3</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Modular pipeline <code>TRILEGAL + MAPPINGS III (&lt;10 Myr) + BC03 (&gt;10 Myr) + SKIRT (THEMIS) + CSST simulator</code> (<code>Tang+2026, A&amp;A accepted</code>) <a class="ref-link" href="#talk-3">Talk 3</a>.</li>
+                  <li>2025 7-band mock images and truth catalogs for a <code>TNG50</code> spiral (<code>10 Mpc</code>, ~517k resolved stars) and dwarf (<code>1 Mpc</code>, ~770k stars) released on China-VO (<code>s/101857</code>), with initial crowded-field PSF photometry tests <a class="ref-link" href="#talk-3">Talk 3</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Incorporate updated 2026 9-band spatially varying PSF libraries (including <code>WB, WI, V</code>) <a class="ref-link" href="#talk-3-q2">Talk 3·Q2</a>.</li>
+                  <li>Add galaxy-wide <strong>diffuse ionized gas (DIG)</strong> currently absent from <code>MAPPINGS III</code> H II/PDR sub-grid emission <a class="ref-link" href="#talk-3-q3">Talk 3·Q3</a>.</li>
+                  <li>Connect to higher-resolution ISM hydrodynamical simulations (<code>FIRE</code> / <code>COLIBRE</code>; Lizhi Xie noted SAMs lack 2D/3D spatial structure for resolved imaging) <a class="ref-link" href="#talk-3-q2">Q2</a><a class="ref-link" href="#talk-3-q3">Q3</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li class="no-demand">No external joint observation requested; <strong>Prof. Bressan</strong> proposed a pre-CSST test comparing <strong><code>FIR/radio</code> SFR vs. Balmer-corrected <code>Hα</code> SFR in face-on vs. edge-on disk galaxies</strong> to constrain DIG fractions, alongside cross-checks using <code>Orion</code> 3D regions and <strong>CSST's own <code>IFS</code></strong> <a class="ref-link" href="#talk-3-q3">Talk 3·Q3</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Benchmark <code>SExtractor</code>, <code>Photutils</code>, and crowded-field forced PSF photometry on the China-VO mocks, and conduct <strong>artificial star tests (ASTs)</strong> to disentangle blending, binaries, and 3D dust biases <a class="ref-link" href="#talk-3">Talk 3</a>.</li>
+                  <li>Re-run mocks once 9-band PSFs are ready, plug in <code>FIRE/COLIBRE</code> snapshots, and consider updating CSST white-paper proposals <a class="ref-link" href="#talk-3-q2">Talk 3·Q2</a>.</li>
+                  <li>Carry out the face-on vs. edge-on DIG diagnostic test <a class="ref-link" href="#talk-3-q3">Talk 3·Q3</a>.</li>
+                </ul>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                4. Resolved SFHs in Nearby Galaxies, SFH–IMF Degeneracy &amp; Calibration
+                <span class="participants">Yi Ren, Alessandro Bressan, Xiaoting Fu, Ji Yang, Jing Tang</span>
+                <div class="row-refs">
+                  <a class="ref-link" href="#talk-7">Talk 7</a>
+                </div>
+              </td>
+              <td>
+                <ul>
+                  <li>Overcomes ground-based NIR depth and seeing limits to extend resolved CMD-SFH inversion out to <code>~40 Mpc</code>, leveraging CSST's stable space PSF to build pre-computed CMD libraries <a class="ref-link" href="#talk-7">Talk 7</a>.</li>
+                  <li>Reaches faint low-mass main-sequence stars alongside luminous supergiants with deep CSST optical+NUV imaging to directly <strong>break the SFH–IMF degeneracy</strong> and constrain circumstellar dust yields <a class="ref-link" href="#talk-7-q2">Q2</a><a class="ref-link" href="#talk-7-q4">Q4</a>.</li>
+                  <li>Validates consistency between resolved and unresolved stellar population methodologies <a class="ref-link" href="#talk-7-q7">Q7</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Model-free foreground dwarf removal using <code>UKIRT</code> <code>(J-H) vs. (H-K)</code> colors, <code>PARSEC+COLIBRI</code> isochrones, 1:1 PSF image injection, and Poisson likelihood ratio (PLR) fitting (<code>Ren+2021a,b; 2024</code>) <a class="ref-link" href="#talk-7">Talk 7</a>.</li>
+                  <li>Derived SFHs for 9 Local Group dwarfs (capturing a <code>~35 Myr</code> SFR jump in <code>NGC 6822</code>) and <code>M31</code> (capturing the ~450 Myr <code>M32</code> collision waveform) plus <code>M31/M33</code> 2D TRGB metallicity gradients and extinction maps <a class="ref-link" href="#talk-7">Talk 7</a><a class="ref-link" href="#talk-7-q4">Q4</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><strong>Evaluate TRGB metallicity sensitivity and dusty AGB/carbon-star behavior in CSST's <code>z</code> band (<code>~1 µm</code>)</strong> compared to metallicity-insensitive <code>2 µm</code> <code>K</code>-band data <a class="ref-link" href="#talk-7-q4">Talk 7·Q4</a>.</li>
+                  <li>Incorporate environmentally self-regulated <strong><code>IGIMF</code></strong> prescriptions to distinguish stochastic sampling from genuine IMF variations <a class="ref-link" href="#talk-7-q4">Q4</a><a class="ref-link" href="#talk-7-q6">Q6</a>.</li>
+                  <li>Account for foreground/background cloud geometry in differential extinction and plot cumulative stellar mass fractions to avoid <code>log(t)</code> binning compression <a class="ref-link" href="#talk-7-q3">Q3</a><a class="ref-link" href="#talk-7-q6">Q6</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><strong><code>JWST</code> (<code>K ~ 2 µm</code>)</strong>: provides a metallicity-insensitive TRGB benchmark and, combined with CSST photometry, constrains the age–metallicity relation (AMR) <a class="ref-link" href="#talk-7-q4">Talk 7·Q4</a>.</li>
+                  <li><strong>Future <code>ELT</code>-class spectroscopy</strong> (noted by Yi Ren): needed to obtain individual extragalactic stellar metallicities for precise AMR integration <a class="ref-link" href="#talk-7-q4">Talk 7·Q4</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><strong>Methods paper (Yi Ren + Prof. Bressan)</strong>: Feed CSST filter curves into the existing image-injection CMD pipeline, vary the input IMF / test <code>IGIMF</code>, and add cumulative mass fraction curves to quantify CSST's SFH vs. IMF resolving power <a class="ref-link" href="#talk-7-q3">Q3</a><a class="ref-link" href="#talk-7-q6">Q6</a>.</li>
+                  <li><strong>Same-region benchmark (proposed by Prof. Bressan)</strong>: Run resolved CMD star counting and total-photon integrated unresolved SPS in parallel on an identical nearby-galaxy patch <a class="ref-link" href="#talk-7-q7">Q7</a>.</li>
+                  <li><strong>Yang Chen + Yi Ren</strong>: Test TRGB calibration in CSST <code>z</code> band <a class="ref-link" href="#talk-7-q4">Q4</a>; construct a pre-computed space-PSF CMD library <a class="ref-link" href="#talk-7">Talk 7</a>.</li>
+                </ul>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                5. Slitless Spectroscopy (<code>R~200</code>) + Photometry SED/SFH &amp; Quenching
+                <span class="participants">Yunkun Han, Zeyu Gao, Xianzhong Zheng, Alessandro Bressan, Xiaoting Fu</span>
+                <div class="row-refs">
+                  <a class="ref-link" href="#talk-4">Talk 4</a>
+                  <a class="ref-link" href="#talk-8">Talk 8</a>
+                  <a class="ref-link" href="#day1-closing">Day 1 Summary</a>
+                </div>
+              </td>
+              <td>
+                <ul>
+                  <li>Joint fitting of CSST photometry and <code>GU/GV/GI</code> slitless spectra (down to <code>SNR ≥ ~1</code>) with <code>BayeSED3</code> substantially improves redshift and physical-parameter constraints for star-forming galaxies and tests TP-AGB, binary, and IMF models via HBI <a class="ref-link" href="#talk-4">Talk 4</a>.</li>
+                  <li>Uses resolution-insensitive <strong><code>D_n(4000)</code></strong> alongside CSST <code>NUV/u</code> constraints on recent SFHs, eliminating the <code>~±50%</code> systematic age bias of parametric/non-parametric SED fits via cosmological priors and testing <strong>probabilistic gating</strong> in environmental quenching <a class="ref-link" href="#talk-8">Talk 8</a><a class="ref-link" href="#talk-8-q1">Q1</a><a class="ref-link" href="#talk-8-q2">Q2</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><code>BayeSED3</code> (&gt;10× faster than <code>Bagpipes</code>, with <code>GUI/HBI/SBI</code>) + <code>CESS</code> slitless simulator, tested on 100k DESI-matched mocks comparing <code>BC03/CB07/M05/Yunnan-II/BPASS v2.0</code> <a class="ref-link" href="#talk-4">Talk 4</a>.</li>
+                  <li><code>IllustrisTNG</code>-informed SFH/CEH reconstruction pipeline (<code>TNG↔EAGLE</code> scatter <code>0.3–0.4 dex</code>, forward-modeling SDSS <code>D_n(4000)/Hδ_A</code>, demonstrating why star-forming galaxies isolate quenching mechanisms) <a class="ref-link" href="#talk-8">Talk 8</a><a class="ref-link" href="#talk-8-q4">Q4</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Replace simplified parametric <code>tau</code> SFHs in CSST slitless SPS mocks with <strong>Zeyu Gao's realistic <code>TNG</code>-informed SFH/CEH library</strong> <a class="ref-link" href="#talk-8-q2">Talk 8·Q2</a>.</li>
+                  <li>Account for binary UV brightening and <code>[α/Fe]</code> opacity reduction lowering <code>D4000</code> <a class="ref-link" href="#talk-8-q2">Q2</a>; add multi-simulation priors (e.g., <code>EAGLE</code>) <a class="ref-link" href="#talk-8-tea">Coffee</a>.</li>
+                  <li>Test <code>BPASS v2.2.1/v2.3</code>, pair <strong>helium-enriched single stars vs. binaries (<code>Yunnan-II</code>)</strong> against the UV upturn–<code>Mg₂</code> relation <a class="ref-link" href="#talk-4-q2">Talk 4·Q2</a>, expand <code>z &gt; 0.5</code> quiescent mocks <a class="ref-link" href="#talk-4-q3">Q3</a>, and define <strong>minimal robust observables at <code>R~200</code></strong> <a class="ref-link" href="#day1-closing">Day 1 Summary</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li class="no-demand">No separate external-telescope campaign proposed; slitless spectral deblending uses <strong>CSST's own high-resolution multi-band imaging priors</strong> <a class="ref-link" href="#talk-4-q3">Talk 4·Q3</a> (<code>SDSS/DESI/GALEX</code> are existing calibration/mock data; high-res absorption spectroscopy complementarity is covered in Row 6).</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><strong>Zeyu Gao</strong>: Supply realistic <code>TNG</code>-informed SFH/CEH catalogs for CSST slitless SPS mocks and test Bayesian full-spectrum and <code>D_n(4000)</code> recovery <a class="ref-link" href="#talk-8-q2">Talk 8·Q2</a>.</li>
+                  <li><strong>Xianzhong Zheng's proposal (Yunkun Han follow-up)</strong>: Develop <strong>joint/mixture Bayesian deblending</strong> for overlapping slitless spectra using CSST imaging position/morphology priors plus non-ideal flux calibration <a class="ref-link" href="#talk-4-q3">Talk 4·Q3</a>.</li>
+                  <li>Calibrate single/binary UV channels on globular clusters (<code>47 Tuc</code>) and <code>GALEX</code> ellipticals, and expand high-z quiescent mocks &amp; new <code>BPASS</code> checks <a class="ref-link" href="#talk-4-q1">Q1</a><a class="ref-link" href="#talk-4-q2">Q2</a>.</li>
+                </ul>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                6. Massive-Galaxy Radial IMF &amp; Empirical Cool-Dwarf Libraries
+                <span class="participants">Meng Gu, Xianzhong Zheng, Xiaoting Fu, Alessandro Bressan, Participants</span>
+                <div class="row-refs">
+                  <a class="ref-link" href="#talk-5">Talk 5</a>
+                </div>
+              </td>
+              <td>
+                <ul>
+                  <li>Uncovers metallicity-driven radial bottom-heavy <code>α_IMF</code> gradients in massive ETGs (neglecting which underestimates stellar mass within <code>1 Re</code> by ~40%), contrasting with radially flat <code>[Mg/Fe]</code> (tracing evolved massive stars) <a class="ref-link" href="#talk-5">Talk 5</a><a class="ref-link" href="#talk-5-q3">Q3</a>.</li>
+                  <li>Addresses CSST's <code>R ~ 200</code> slitless limitation (too coarse for faint dwarf absorption lines) by positioning CSST high-resolution optical imaging within a multi-facility framework <a class="ref-link" href="#talk-5-q2">Talk 5·Q2</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><code>Magellan/LDSS-3</code> high-S/N (<code>&gt; 200/Å</code>, <code>R ~ 3000</code>) long-slit spectra and 12-parameter radial profiles for <code>41</code> <code>MASSIVE</code> ETGs (<code>arXiv:2606.24032</code>) <a class="ref-link" href="#talk-5">Talk 5</a>.</li>
+                  <li>Full-spectrum fitting with <code>alf</code> (<code>MILES + E-IRTF + XSL DR3</code>, <code>MIST v1.2</code>, 19-element response functions), calibrated on globular clusters <a class="ref-link" href="#talk-5">Talk 5</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Overcome the solar-neighborhood bias in empirical libraries lacking high-<code>[Z/H]</code>, high-<code>[α/Fe]</code>, and ultra-cool M dwarfs (theoretical molecular bands remain imprecise; narrow Lick indices preferred) <a class="ref-link" href="#talk-5-q4">Talk 5·Q4</a>.</li>
+                  <li>Evaluate the upcoming <code>MIST v2.0</code> release (incorporating <code>α</code> variations and rotation) <a class="ref-link" href="#talk-5">Talk 5</a>.</li>
+                  <li>Clarify mass sensitivity weights of <code>Na I</code>/molecular features, <code>[Na/Fe]</code> degeneracy, late rejuvenation effects, and chemical-evolution consistency from early <code>top-heavy</code> to late <code>bottom-heavy</code> IMFs <a class="ref-link" href="#talk-5-q3">Q3</a><a class="ref-link" href="#talk-5-q4">Q4</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><strong><code>MUST / JUST</code> (high-resolution spectroscopy)</strong>: <strong>CSST <code>0.15"</code> multi-band imaging discovers large strong-lensing samples and maps light profiles</strong>, while <code>MUST/JUST</code> (<code>R ~ 2500–5000</code>, high blue sensitivity) delivers deep absorption-line spectra and kinematics for joint "lensing + dynamics + SPS" constraints <a class="ref-link" href="#talk-5-q2">Talk 5·Q2</a>.</li>
+                  <li><strong><code>Euclid H</code> &amp; <code>Roman K</code> (NIR broadband photometry)</strong>: Combined with CSST optical imaging via strict PSF matching, especially using cool-dwarf-sensitive <code>Roman K</code> band for joint non-parametric SFH + IMF fits <a class="ref-link" href="#talk-5-q5">Talk 5·Q5</a>.</li>
+                  <li><strong><code>LAMOST</code> + <code>Gaia</code></strong>: Cross-calibrated empirical cool-dwarf spectral library expansion <a class="ref-link" href="#talk-5-q4">Talk 5·Q4</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Develop joint analysis plans combining <strong>CSST strong-lensing discovery &amp; optical imaging + <code>MUST/JUST</code> high-res spectroscopy + <code>Euclid H / Roman K</code> photometry</strong> with rigorous PSF homogenization <a class="ref-link" href="#talk-5-q2">Q2</a><a class="ref-link" href="#talk-5-q5">Q5</a>.</li>
+                  <li>Assess building a high-<code>[Z/H]</code> cool-dwarf template extension using <strong><code>LAMOST</code> (<code>15–16 mag</code>) spectra calibrated with <code>Gaia</code> parallaxes/CMDs</strong> (avoiding pipeline <code>log g</code> systematics) <a class="ref-link" href="#talk-5-q4">Talk 5·Q4</a>.</li>
+                  <li>Test <code>MIST v2.0</code> and <code>XSL DR3</code> on globular clusters and <code>MASSIVE</code> galaxies <a class="ref-link" href="#talk-5">Talk 5</a>.</li>
+                </ul>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                7. Common-Envelope Binaries, Luminous Red Novae &amp; Blue Stragglers
+                <span class="participants">Zhuo Chen, Alessandro Bressan, Xiaoting Fu</span>
+                <div class="row-refs">
+                  <a class="ref-link" href="#talk-10">Talk 10</a>
+                </div>
+              </td>
+              <td>
+                <ul>
+                  <li>Elucidates the physical chain from AGB binary wind-RLOF and BHL wind-drag multi-year precursors to pre-outburst dips and <code>H⁻</code> radiation-pressure acceleration inside the hydrogen recombination front <a class="ref-link" href="#talk-10">Talk 10</a><a class="ref-link" href="#talk-10-q1">Q1</a>.</li>
+                  <li>Clarifies stellar-population impact boundaries: while LRNe themselves are rare (<code>~1/yr</code> in M31) and negligible for integrated SSPs, contact-binary mergers (the <code>V1309 Sco</code> channel) continuously populate <strong>blue stragglers</strong> that cannot be ignored in <strong>CSST resolved star-cluster CMDs</strong> <a class="ref-link" href="#talk-10-q2">Talk 10·Q2</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Multi-phase inversion of <code>V1309 Sco</code>, <code>AT 2019zhd</code>, and M31's <code>AT 2025abao</code> (<code>WFST + NEOWISE</code>, Nov 2025 outburst) spanning progenitor, precursor, dip, and SED cooling <a class="ref-link" href="#talk-10">Talk 10</a>.</li>
+                  <li>In-house 1D RHD code <code>Guangqi</code> + <code>RADMC-3D</code> + <code>MESA</code> demonstrating <code>H⁻</code> opacity (<code>&gt;20×</code> Thomson, <code>~10^13 cm^-3</code> near-LTE) acceleration and 3D wind-focused binary period bifurcation <a class="ref-link" href="#talk-10">Talk 10</a><a class="ref-link" href="#talk-10-q1">Q1</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Refine non-gray radiative transfer incorporating <code>H⁻</code> and cool outer <code>TiO/VO</code> molecular bands alongside CE ejection vs. merger bifurcation modeling <a class="ref-link" href="#talk-10">Talk 10</a><a class="ref-link" href="#talk-10-q1">Q1</a>.</li>
+                  <li>Account for blue stragglers formed via contact-binary mergers when interpreting young blue sequences in CSST resolved cluster and galaxy CMDs <a class="ref-link" href="#talk-10-q2">Talk 10·Q2</a>.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><strong><code>WFST</code> and future <code>LSST / Roman</code></strong> (explicitly highlighted by Zhuo Chen): combine deep wide-field imaging with long-baseline optical/NIR time-domain monitoring alongside CSST to capture LRN <strong>quiescent progenitors and multi-year precursors</strong> <a class="ref-link" href="#talk-10">Talk 10</a>.</li>
+                  <li class="no-demand">Note: <code>NEOWISE</code>, <code>Gaia DR3</code>, <code>LAMOST</code>, and <code>ALMA</code> reflect existing archival datasets reviewed in the talk rather than new joint CSST proposals.</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Leverage <strong>CSST + WFST (and <code>LSST / Roman</code>)</strong> deep multi-epoch archives and time-domain monitoring to systematically identify LRN progenitors and multi-year precursors in nearby galaxies (e.g., <code>AT 2025abao</code> analogs) <a class="ref-link" href="#talk-10">Talk 10</a>.</li>
+                </ul>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 4. Day 1 AM -->
+    <section id="day1-am" aria-labelledby="day1-am-title">
+      <div class="section-heading">
+        <h2 id="day1-am-title">4. Day 1 Morning Session (November 10, 2026)</h2>
+        <span class="section-tag">09:30–12:00 · Chair: Xiaoting Fu</span>
+      </div>
+
+      <div class="session-banner" id="opening">
+        <h3>Opening Address</h3>
+        <span class="session-meta">Speaker: Xiaoting Fu (Purple Mountain Observatory, CAS)</span>
+      </div>
+
+      <div class="talk-card">
+        <p>Xiaoting Fu welcomed in-person and online participants to Purple Mountain Observatory, expressed gratitude to <strong>Prof. Ji Yang</strong> for his continued support of stellar evolution and stellar population research for CSST, and introduced the workshop's goal on the occasion of <strong>Prof. Alessandro Bressan's</strong> visit (CAS PIFI Visiting Professor and Distinguished Consultant to the CSST Joint Science Center). Dedicated open-discussion blocks were built into the schedule to bridge stellar evolution and population synthesis models, survey simulations and calibrations, and future CSST multi-band photometry and slitless spectroscopy analyses.</p>
+      </div>
+
+      <!-- Talk 1 -->
+      <article class="talk-card" id="talk-1">
+        <div class="talk-header">
+          <div>
+            <h3 class="talk-title">Talk 1: Modelling Stellar Populations in Galaxies</h3>
+            <p class="talk-speaker"><strong>Speaker:</strong> Alessandro Bressan (SISSA / CAS PIFI Visiting Professor) · <em>Subtitle: From Stellar Evolution &amp; PARSEC to Panchromatic Population Synthesis</em></p>
+          </div>
+          <div class="talk-header-right">
+            <a class="back-link" href="#matrix">&uarr; Matrix</a>
+            <span class="talk-pill">Day 1 AM</span>
+          </div>
+        </div>
+
+        <h4>Summary of Main Content</h4>
+        <p>Prof. Bressan presented a comprehensive framework connecting single- and binary-star evolution physics (<code>PARSEC</code>) through isochrones and radiative transfer to panchromatic stellar population synthesis (SPS) and galaxy SED fitting, aiming to bridge stellar astrophysics and extragalactic studies.</p>
+        <ul>
+          <li><strong>Stellar Physics &amp; <code>PARSEC</code> Evolutionary Grids (<code>0.09–600 M☉</code>, <code>Pop III</code> to <code>Z = 0.06</code>)</strong>: Calibrated on <code>Caffau+11</code> solar abundances and helioseismology (<code>Z_init = 0.0177, Y_init = 0.28, MLT = 1.74, dY/dZ = 1.78</code>), low-mass surface boundary conditions, convective overshooting, and rotational mixing have been refined using <code>Gaia DR2/DR3</code> clusters (<code>47 Tuc, Hyades, Praesepe, M67, NGC 6397</code>), Bayesian analysis of 58 detached double-lined eclipsing binaries (DDLEBs, showing small core overshoot <code>λ_ov ≈ 0.4–0.5</code> plus rotation distributions), white-dwarf initial–final mass relations (IFMR) and lithium abundances (requiring envelope overshoot <code>Λ_e</code> increasing from <code>0.5</code> to <code>2.0</code> with initial mass), and <code>JWST</code> <code>NGC 628</code> TRGB observations.</li>
+          <li><strong>Super-AGB, EC-SNe &amp; Very Massive / Binary Evolution</strong>: In collaboration with <strong>Xiaoting Fu</strong> at PMO, new evolutionary tracks for <strong>Super-AGB stars and electron-capture supernovae (EC-SNe)</strong> using updated <code>12C+12C</code> reaction rates (<code>JINA</code>, lower mass limit ~<code>7.6 M☉</code>) are currently being computed; alongside <code>350–600 M☉</code> stellar models coupled to binary evolution and mergers via <code>SEVN / GALSEVN</code> (covering PPISN, PISN, and DBH channels).</li>
+          <li><strong>Integrated Populations, Independent Helium Gap &amp; Panchromatic Tools</strong>: Reviewed breaking the 3/2 age–metallicity degeneracy in ~14,000 SDSS galaxies via Lick indices (<code>Hβ</code>, <code>[MgFe]</code>, <code>[α/Fe]</code>). Noted that SSP separability breaks down under a time-varying IMF, and emphasized that standard SPS grids tie helium to metallicity via a fixed <code>ΔY/ΔZ</code> rather than leaving <strong>helium abundance as an independent free parameter</strong>—a gap PMO computing resources can now systematically address. Highlighted CSST passbands within <code>GRASIL</code> (warning that UV/NUV bands carry the largest theoretical uncertainty due to molecular-cloud escape timescales <code>t_esc</code>) and introduced the fast open-source SED fitter <code>GalaPy</code> (700–1000 likelihood evaluations/s, with planned spectral fitting, self-consistent AGN, and SBI).</li>
+        </ul>
+
+        <details class="qa-block" id="talk-1-qa" open>
+          <summary>Post-Talk Discussion (3 Q&amp;As)</summary>
+          <div class="qa-content">
+            <div class="qa-item" id="talk-1-q1">
+              <div class="qa-q">Q1 (Participant): Why is the convective overshoot parameter <code>λ</code> treated as dimensionless across both massive stars and red giants?</div>
+              <p class="qa-a"><strong>Prof. Bressan:</strong> <code>λ = l / H_p</code> is normalized to the local pressure scale height <code>H_p</code>, so scale dependence is absorbed into <code>H_p</code>. In practice <code>λ</code> is not strictly constant—IFMR and carbon-star luminosities show <code>Λ_e</code> rising from <code>0.5</code> to <code>2.0</code> with mass, likely reflecting unmodeled 1D physics such as core–envelope shear and rotational mixing.</p>
+            </div>
+            <div class="qa-item" id="talk-1-q2">
+              <div class="qa-q">Q2 (Participant): Do 1D or 3D hydrodynamical simulations physically exhibit convective overshooting?</div>
+              <p class="qa-a"><strong>Prof. Bressan &amp; Xiaoting Fu:</strong> Many 3D RHD simulations (e.g., Freytag, Steffen, Viallet, Arnett+15) clearly show overshooting; Bressan and Jing Tang inspected published figures claiming "zero/minimal overshoot" and still found noticeable overshooting, while Jing Tang also studied envelope overshoot effects on blue loops (see <a href="#talk-6-q1">Talk 6, Q1</a>). <strong>Xiaoting Fu</strong> added that 3D model atmospheres require a smaller mixing-length <code>α_MLT</code> than 1D stellar interiors because surface layers track material transport whereas deep convective cores track energy transport.</p>
+            </div>
+            <div class="qa-item" id="talk-1-q3">
+              <div class="qa-q">Q3 (Participant): When building 3D model atmospheres, should simulations start from <code>τ = ∞</code> or couple directly from the overshoot boundary layer?</div>
+              <p class="qa-a"><strong>Prof. Bressan:</strong> Separating atmospheric structure from radiative transfer, structural simulations should extend deep enough for the model itself to predict the radiative boundary layer self-consistently, noting recent findings that red supergiant surfaces can be dominated by a few giant convective cells.</p>
+            </div>
+          </div>
+        </details>
+      </article>
+
+      <!-- Talk 2 -->
+      <article class="talk-card" id="talk-2">
+        <div class="talk-header">
+          <div>
+            <h3 class="talk-title">Talk 2: CSST Driven Thinkings About Stellar Physics, Stellar Populations, and Galaxies</h3>
+            <p class="talk-speaker"><strong>Speaker:</strong> Chao Liu (NAOC) · <em>Program Title: Recent Update on CSST</em></p>
+          </div>
+          <div class="talk-header-right">
+            <a class="back-link" href="#matrix">&uarr; Matrix</a>
+            <span class="talk-pill">Day 1 AM</span>
+          </div>
+        </div>
+
+        <h4>Summary of Main Content</h4>
+        <p>Chao Liu outlined CSST's cross-scale scientific opportunities and presented a multi-year roadmap for developing AI-accelerated stellar atmospheres, atomic physics solvers, and galaxy/CMD inference models tailored to big-data surveys.</p>
+        <ul>
+          <li><strong>CSST Data Volume &amp; Cross-Scale Samples</strong>: Over 10 years, CSST will generate <strong><code>10–50 PB</code></strong> across multi-band UV–optical imaging and three slitless spectroscopic bands (<code>GU, GV, GI</code>), observing ~<strong>100 nearby resolved galaxies</strong> out to <code>~20 Mpc</code> (reaching <code>~27 mag</code> in <code>150s×10</code> exposures within <code>4 Mpc</code> such as <code>M81</code>, ~2.5 mag below the TRGB) and seamlessly linking Galactic single stars to unresolved <code>z ~ 6</code> galaxies. While AI excels at pattern mining, the core scientific objective remains solving inverse problems to uncover new physics.</li>
+          <li><strong>Stellar Atmosphere 2.0 Roadmap (5–10 yr Horizon)</strong>: Given metal-line limitations in 1D grids (<code>Kurucz, MARCS, PHOENIX, TLUSTY</code>) and the prohibitive cost of full 3D RHD+NLTE runs (&gt;20 cluster hours per solar star), the team developed differentiable 1D <code>Kurucz-N1</code> (<code>Li+2025</code>), tested <code>NLTE-PINN</code> (finding full stellar-structure PINNs fail to converge), and prioritized a <strong>dual-surrogate micro-volume-element simulator (Path II)</strong> coupling separate NLTE radiative-transfer and RHD surrogates constrained by hard conservation laws.</li>
+          <li><strong>AI Atomic Physics &amp; Galaxy/CMD Inference</strong>: Demonstrated a B-spline variational hypernetwork (<code>Head H</code>) achieving <code>FAC/GRASP2K</code>-level accuracy on low-lying <code>Li-like</code> (<code>Z ≤ 14</code>) energy levels (median error <code>~281 cm⁻¹</code>) and passing <code>Lyman/Balmer</code> &amp; Kirchhoff law tests in a <code>~10^6</code>-atom H–He micro-volume-element (next extending to <code>C, N, O</code>). On galaxies, presented DNN SFH inference matching <code>MATCH</code>, a <strong>diffusion-model CMD emulator</strong> reproducing <code>PARSEC</code> CMDs on <code>HST M31</code> dwarfs (~2 days multi-GPU training enabling fast batch application), and an ongoing time-dependent <code>M2M + chemical evolution</code> dynamical collaboration.</li>
+        </ul>
+
+        <details class="qa-block" id="talk-2-qa" open>
+          <summary>Post-Talk Discussion (4 Q&amp;As)</summary>
+          <div class="qa-content">
+            <div class="qa-item" id="talk-2-q1">
+              <div class="qa-q">Q1 (Participant): How do pure PINNs compare with hybrid neural-network + exact physical solver workflows?</div>
+              <p class="qa-a"><strong>Chao Liu:</strong> PINNs work for simple constraints (such as hydrostatic equilibrium in <code>Kurucz-N1</code>), but embedding full stellar-structure equations in the loss prevents convergence. The team therefore favors <strong>surrogate models</strong> trained on physics input–output pairs with key conservation laws enforced explicitly. <strong>Xiaoting Fu</strong> also noted ongoing efforts to incorporate fuller quantum-physics corrections into stellar atmospheres.</p>
+            </div>
+            <div class="qa-item" id="talk-2-q2">
+              <div class="qa-q">Q2 (Participant): Should next-generation model atmospheres first be benchmarked on the Sun and well-characterized nearby stars?</div>
+              <p class="qa-a"><strong>Chao Liu:</strong> Agreed, noting that existing models already perform well on solar-neighborhood main-sequence stars; ab-initio improvements should therefore target difficult regimes—<strong>very-low-mass stars, giants, supergiants, massive/extremely metal-poor stars</strong>, and anomalous spectra (such as unexplained residual lines in <code>LAMOST</code>).</p>
+            </div>
+            <div class="qa-item" id="talk-2-q3">
+              <div class="qa-q">Q3 (Alessandro Bressan &amp; Xiaoting Fu): How are degeneracies, incomplete theoretical training coverage at high redshift, and composition variations (<code>[α/Fe]</code>, helium <code>Y</code>) handled in diffusion/AI inversion?</div>
+              <p class="qa-a"><strong>Chao Liu:</strong> Observational incompleteness is addressed via artificial star tests, whereas missing theoretical tracks at extreme high redshifts remain fundamental (explaining his caution toward high-z population inversions). Differentiable forward emulators map out full Bayesian posterior PDFs rather than forcing a single best fit. Addressing <strong>Xiaoting Fu's</strong> point that <code>[α/Fe]</code> and <code>Y</code> alter stellar lifetimes and CMD morphology, <strong>Chao Liu immediately agreed</strong> to add <code>Y</code> and <code>[α/Fe]</code> as explicit conditioning inputs alongside <code>DM</code> and <code>A_V</code> in the diffusion CMD model.</p>
+            </div>
+            <div class="qa-item" id="talk-2-q4">
+              <div class="qa-q">Q4 (Alessandro Bressan): Can total energy/flux conservation allow a direct mapping from stellar interior boundaries to integrated fluxes and key abundance lines without full line-by-line radiative transfer?</div>
+              <p class="qa-a"><strong>Chao Liu:</strong> That mirrors the surrogate concept, though aiming for a <strong>"grey-box"</strong> retaining essential physical equations rather than a pure black box. <strong>Xiaoting Fu</strong> noted integrated fluxes may allow shortcuts whereas individual element abundances still require resolving diagnostic lines; Prof. Bressan suggested AI might help identify the minimal subset of abundance-sensitive lines.</p>
+            </div>
+          </div>
+        </details>
+      </article>
+    </section>
+
+    <!-- 5. Day 1 PM -->
+    <section id="day1-pm" aria-labelledby="day1-pm-title">
+      <div class="section-heading">
+        <h2 id="day1-pm-title">5. Day 1 Afternoon Session (November 10, 2026)</h2>
+        <span class="section-tag">13:51–17:16 · Chair: Xiaoting Fu</span>
+      </div>
+
+      <!-- Talk 3 -->
+      <article class="talk-card" id="talk-3">
+        <div class="talk-header">
+          <div>
+            <h3 class="talk-title">Talk 3: Mock CSST NUV-NIR imaging of TNG50 galaxies with resolved stellar populations</h3>
+            <p class="talk-speaker"><strong>Speaker:</strong> Jing Tang (NAOC) · <em>Paper: Tang et al. 2026, A&amp;A accepted</em></p>
+          </div>
+          <div class="talk-header-right">
+            <a class="back-link" href="#matrix">&uarr; Matrix</a>
+            <span class="talk-pill">Day 1 PM</span>
+          </div>
+        </div>
+
+        <h4>Summary of Main Content</h4>
+        <p>Targeting CSST's resolved nearby-galaxy program (<code>PSF ~ 0.15"</code>, <code>1.1 deg²</code> FOV, <code>17,500 deg²</code> survey, blue supergiants detectable out to <code>~40 Mpc</code> across ~<code>10,000</code> galaxies), Jing Tang presented end-to-end physically self-consistent mock imaging and ground-truth catalogs to benchmark crowded-field photometry and SFH recovery prior to observations.</p>
+        <ul>
+          <li><strong>Target Selection &amp; Three-Stage Simulation Pipeline</strong>: Selected a face-on <code>IllustrisTNG50</code> spiral (<code>ID = 666210, M* = 7.35×10^9 M☉</code> placed at <code>10 Mpc</code>, fitting inside a single <code>9k×9k</code> detector) and a WLM-like dwarf irregular (<code>ID = 860672, M* = 5.367×10^7 M☉</code> at <code>1 Mpc</code>). The pipeline combines: (1) <code>TRILEGAL</code> (<code>PARSEC v1.2S + COLIBRI + YBC</code>, <code>Chabrier</code> IMF, <code>30%</code> non-interacting binaries; see <a href="#talk-6">Talk 6</a>) sampling resolved bright stars (~517k and ~770k stars, respectively) alongside diffuse light from unresolved stars (<code>BC03</code>, <code>&gt;10 Myr</code>) and H II/PDR emission (<code>MAPPINGS III</code>, <code>&lt;10 Myr</code>); (2) 3D <code>SKIRT</code> radiative transfer with <code>THEMIS</code> dust; and (3) the CSST imaging simulator (2025 7-band <code>NUV,u,g,r,i,z,y</code> passbands prior to <code>WB/WI</code> PSF availability) including spatially varying PSFs, sky background, stray light, and detector noise.</li>
+          <li><strong>Public Data Release &amp; Ongoing Benchmarks</strong>: Mock images and truth catalogs are publicly available on China-VO (<a href="https://nadc.china-vo.org/s/101857" target="_blank" rel="noopener noreferrer">nadc.china-vo.org/s/101857</a>). Initial comparisons between <code>SExtractor</code>, <code>Photutils</code>, and collaborator-developed crowded-field forced PSF photometry have been completed, with upcoming artificial star tests (ASTs) planned to isolate blending, binary, and 3D dust systematics in CMD-SFH fitting.</li>
+        </ul>
+
+        <details class="qa-block" id="talk-3-qa" open>
+          <summary>Post-Talk Discussion (3 Q&amp;As)</summary>
+          <div class="qa-content">
+            <div class="qa-item" id="talk-3-q1">
+              <div class="qa-q">Q1 (Participant): Why choose a <code>10 Mpc</code> spiral and <code>1 Mpc</code> dwarf instead of an <code>M31</code>-scale galaxy? What is the computational bottleneck?</div>
+              <p class="qa-a"><strong>Jing Tang:</strong> Placing <code>ID 666210</code> at <code>10 Mpc</code> fits the entire disk cleanly onto one <code>9k×9k</code> chip without crossing detector gaps, while <code>1 Mpc</code> matches WLM. Star-by-star spatially varying PSF convolution takes ~60 hours for ~600k stars (~10 hours per 100k stars), making an <code>M31</code>-mass (~10× more massive) star-by-star image simulation computationally prohibitive.</p>
+            </div>
+            <div class="qa-item" id="talk-3-q2">
+              <div class="qa-q">Q2 (Xiaoting Fu, Lizhi Xie, Jing Tang): Photometric differences between cores and outskirts, whether semi-analytic models (SAMs) can generate similar mocks, and impacts of the new 9-band configuration (<code>WB, WI, V</code>)?</div>
+              <p class="qa-a"><strong>Responses:</strong> Tang noted outskirts behave like normal sparse fields while crowding dominates bulges, spiral arms, and star-forming knots, with strong source-density variations across NUV–NIR bands; the pipeline can be quickly re-run once updated <code>WB, WI, V</code> PSFs arrive. <strong>Lizhi Xie</strong> confirmed SAMs lack true 2D/3D spatial structures (spiral arms, clumps) and are suited only to unresolved galaxy statistics. <strong>Xiaoting Fu</strong> suggested evaluating updates to CSST white-paper science cases reflecting the revised 9 bands.</p>
+            </div>
+            <div class="qa-item" id="talk-3-q3">
+              <div class="qa-q">Q3 (Zhiyu Zhang, Alessandro Bressan, Xiaoting Fu): How do diffuse ionized gas (DIG) and sub-grid clumpy ISM affect optical photometry and ionized-gas tracers?</div>
+              <p class="qa-a"><strong>Discussion &amp; Actionable Check:</strong> <strong>Zhiyu Zhang</strong> noted a substantial fraction of extragalactic <code>Hα</code> photons originate in DIG outside compact H II regions; Tang confirmed <code>MAPPINGS III</code> currently models only <code>&lt;10 Myr</code> H II/PDR emission without galaxy-wide DIG. <strong>Prof. Bressan proposed an immediate pre-CSST check:</strong> compare dust-free <code>FIR/radio</code> SFRs against Balmer-decrement-corrected <code>Hα</code> SFRs in face-on vs. edge-on disk galaxies to constrain the true DIG contribution. Participants also discussed swapping in higher-resolution ISM simulations (<code>FIRE</code>, <code>COLIBRE</code>) and cross-calibrating with 3D star-forming regions like <code>Orion</code> or <code>CSST IFS</code> (<code>0.2"</code>, <code>6"×6"</code>, <code>350–1000 nm</code>).</p>
+            </div>
+          </div>
+        </details>
+      </article>
+
+      <!-- Talk 4 -->
+      <article class="talk-card" id="talk-4">
+        <div class="talk-header">
+          <div>
+            <h3 class="talk-title">Talk 4: Bayesian Spectral Energy Distribution Analysis of Galaxies and Application in the CSST Wide-field Slitless Spectroscopy Survey</h3>
+            <p class="talk-speaker"><strong>Speaker:</strong> Yunkun Han (YNAO)</p>
+          </div>
+          <div class="talk-header-right">
+            <a class="back-link" href="#matrix">&uarr; Matrix</a>
+            <span class="talk-pill">Day 1 PM</span>
+          </div>
+        </div>
+
+        <h4>Summary of Main Content</h4>
+        <p>Yunkun Han presented <code>BayeSED3</code> (<code>ascl.net/2410.605</code>) and evaluated how CSST multi-band photometry combined with wide-field slitless spectroscopy constrains galaxy redshifts, physical properties, and underlying SPS ingredients via Bayesian evidence.</p>
+        <ul>
+          <li><strong>Modeling Framework &amp; Slitless Mock Tests</strong>: <code>BayeSED3</code> couples multiple SPS libraries, <code>CLOUDY</code> nebular emission, dust attenuation/re-emission, and AGN components—running &gt;10× faster than <code>Bagpipes</code>—and includes <code>BayeSED3-AI</code> workflows supporting <code>GUI</code>, hierarchical Bayesian inference (<code>HBI</code>), and <code>SBI</code>. Coupled with the CSST slitless simulator <code>CESS</code> (<code>Wen, Zheng, Han et al. 2024</code>), the team tested 7-band photometry plus <code>GU, GV, GI</code> spectra on ~<strong><code>100,000</code> DESI-matched mock galaxies</strong>.</li>
+          <li><strong>Key Findings</strong>: (1) With 7-band CSST photometry alone, prior/model-assumption systematics rival random measurement noise; (2) Adding slitless spectra down to <code>SNR ≥ ~1</code> markedly tightens redshifts and stellar-population parameters in star-forming galaxies (single-band ranking: <code>GI</code> best, <code>GU</code> weakest; combined three bands with <code>SNR / σ_z ~ 20</code> balance completeness and precision, while <code>z &gt; 0.5</code> quiescent galaxies remain challenging); (3) Hierarchical Bayesian evidence disfavors heavy TP-AGB models (<code>CB07, M05</code>) relative to <code>BC03</code>, reveals significant binary-evolution signatures in both star-forming and quiescent galaxies (<code>Yunnan-II</code> outperforming <code>BPASS v2.0</code>, with newer versions to be tested), and favors a <code>Kroupa</code> over a <code>Salpeter</code> IMF.</li>
+        </ul>
+
+        <details class="qa-block" id="talk-4-qa" open>
+          <summary>Post-Talk Discussion (3 Q&amp;As)</summary>
+          <div class="qa-content">
+            <div class="qa-item" id="talk-4-q1">
+              <div class="qa-q">Q1 (Alessandro Bressan &amp; Xiaoting Fu): Should <code>BayeSED3</code> and competing SPS libraries first be validated on Galactic/nearby globular clusters (clean SSPs) before high-z galaxies?</div>
+              <p class="qa-a"><strong>Yunkun Han:</strong> Agreed that SSP cluster benchmarks are valuable for future verification, while noting HBI targets statistical discriminating power across large unresolved galaxy samples. <strong>Xiaoting Fu added an example:</strong> <code>MILES</code> authors calibrate every release on <code>47 Tuc</code>, where earlier <code>Padua 2000</code> models showed a ~<code>250 K</code> MSTO temperature offset that recent updated tracks by Fu and Prof. Bressan shifted by exactly <code>252 K</code> into agreement with observations.</p>
+            </div>
+            <div class="qa-item" id="talk-4-q2">
+              <div class="qa-q">Q2 (Participant, Prof. Bressan, Xiaoting Fu): Where are Yunnan binary models most sensitive, and how are they distinguished from helium-enriched single stars explaining the elliptical UV upturn and its correlation with <code>Mg₂</code>?</div>
+              <p class="qa-a"><strong>Yunkun Han:</strong> Hot stripped binary products and blue stragglers contribute primarily in the <strong>UV</strong>; the group is testing binary UV excess on <code>GALEX</code> ellipticals and extending this to CSST UV passbands. <strong>Prof. Bressan</strong> cautioned that UV accounts for only ~<code>1%</code> of an elliptical's luminosity (making clumpy dust leakage critical) and recalled <code>Bressan+94</code> reproducing both the <code>1550 Å</code> UV upturn and the UV–<code>Mg₂</code> correlation via metal-rich, helium-enriched horizontal-branch single stars, asking whether pure binary channels reproduce that correlation. <strong>Xiaoting Fu</strong> noted binary fraction itself varies with metallicity and proposed jointly testing helium-enriched single-star and binary grids with CSST UV data.</p>
+            </div>
+            <div class="qa-item" id="talk-4-q3">
+              <div class="qa-q">Q3 (Xianzhong Zheng): How to address slitless spectral overlapping between neighboring objects, idealized flux calibration in <code>CESS</code>, and the apparent <code>z ~ 0.5–1</code> quiescent completeness jump?</div>
+              <p class="qa-a"><strong>Discussion &amp; Recommendations:</strong> Because slitless dispersion overlaps neighboring galaxies across pixels, <strong>Xianzhong Zheng suggested</strong> building a <strong>joint/mixture Bayesian deblending model</strong> using CSST's own high-resolution multi-band imaging as spatial and morphological priors. Han confirmed <code>CESS</code> currently assumes ideal flux calibration (residuals to be added later) and clarified the <code>z &gt; 0.5</code> quiescent curve jump is an artifact of very small DESI-matched sample counts above <code>z &gt; 0.5</code>.</p>
+            </div>
+          </div>
+        </details>
+      </article>
+
+      <!-- Talk 5 -->
+      <article class="talk-card" id="talk-5">
+        <div class="talk-header">
+          <div>
+            <h3 class="talk-title">Talk 5: The Stellar Population &amp; Stellar Initial Mass Function of MASSIVE Galaxies</h3>
+            <p class="talk-speaker"><strong>Speaker:</strong> Meng Gu (Tsinghua University, THU) · <em>Related Work: Gu et al. 2022; arXiv:2606.24032</em></p>
+          </div>
+          <div class="talk-header-right">
+            <a class="back-link" href="#matrix">&uarr; Matrix</a>
+            <span class="talk-pill">Day 1 PM</span>
+          </div>
+        </div>
+
+        <h4>Summary of Main Content</h4>
+        <p>Meng Gu investigated spatially resolved stellar population gradients and low-mass IMF variations in ultra-massive early-type galaxies (ETGs, <code>M* &gt; 10^11.5 M☉</code>, <code>D &lt; 108 Mpc</code>) and discussed multi-facility synergies with CSST.</p>
+        <ul>
+          <li><strong>Data, Models &amp; Method</strong>: Analyzed ultra-high-S/N (<code>&gt; 200/Å</code>, <code>0.4–1.0 µm</code>, <code>R ~ 3000</code>) <code>Magellan/LDSS-3</code> long-slit spectra of <code>41</code> <code>MASSIVE</code> ETGs using full-spectrum fitting code <code>alf</code> (<code>MILES + Extended IRTF</code> templates plus extended <code>XSL DR3</code>, <code>MIST v1.2</code> isochrones while tracking upcoming <code>α</code>/rotation-enabled <code>MIST v2.0</code>, and 19-element response functions calibrated on globular clusters), fitting gravity-sensitive dwarf features (<code>Na I 8190 Å</code>, <code>Wing-Ford FeH 9916 Å</code>) relative to giant <code>Ca II</code> lines to simultaneously constrain <code>α_IMF</code> and individual abundances.</li>
+          <li><strong>Key Conclusions</strong>: (1) ETG centers exhibit bottom-heavy low-mass IMFs steeper than <code>Salpeter</code>; (2) From <code>1/16 Re</code> outward, <code>α_IMF</code>, <code>[Fe/H]</code>, and <code>[Na/Fe]</code> drop steeply toward Milky Way levels while stellar age, <code>[Mg/Fe]</code>, and <code>[Si/Fe]</code> remain radially flat; (3) Assuming a fixed Milky Way <code>Kroupa</code> IMF underestimates enclosed stellar mass by ~<code>1.8×</code> within <code>0.5 Re</code> and ~<code>1.6×</code> (~<code>40%</code>) within <code>1 Re</code>; (4) Co-varying <code>[Z/H]</code> and <code>α_IMF</code> amidst flat <code>[Mg/Fe]</code> point to <strong>metallicity</strong> as a primary driver of low-mass IMF variations, qualitatively matching <code>Sharda &amp; Krumholz (2022)</code> cloud-collapse simulations.</li>
+        </ul>
+
+        <details class="qa-block" id="talk-5-qa" open>
+          <summary>Post-Talk Discussion (5 Q&amp;As)</summary>
+          <div class="qa-content">
+            <div class="qa-item" id="talk-5-q1">
+              <div class="qa-q">Q1 (Xianzhong Zheng): To what metallicity and outer-halo regimes does the metallicity-dependent IMF model of <code>Sharda &amp; Krumholz (2022)</code> apply?</div>
+              <p class="qa-a"><strong>Meng Gu:</strong> Current cloud-scale simulations do not yet span full giant-elliptical formation, but the qualitative local-cloud trend—flatter IMFs at low metallicity and steeper bottom-heavy IMFs at high metallicity—agrees with the observed radial gradients.</p>
+            </div>
+            <div class="qa-item" id="talk-5-q2">
+              <div class="qa-q">Q2 (Participant, Xiaoting Fu, Xianzhong Zheng, Meng Gu): Dynamical cross-checks, dry-merger tests, and spectral resolution requirements (<code>CSST + MUST/JUST</code> synergy)?</div>
+              <p class="qa-a"><strong>Discussion Points:</strong> Gu clarified <code>arXiv:2606.24032</code> uses pure stellar-population spectroscopy without Jeans dynamical modeling. Because measuring faint dwarf absorption requires resolving galaxy velocity dispersions <code>σ</code>, <strong>Xiaoting Fu and Xianzhong Zheng noted CSST's <code>R ~ 200</code> slitless spectra (see <a href="#talk-4">Talk 4</a>) cannot directly measure IMF absorption lines</strong>; instead, <strong>CSST forms an ideal synergy with <code>MUST / JUST</code></strong>—CSST's <code>0.15"</code> imaging discovers large strong-lensing samples and measures morphology/apertures, while <code>MUST / JUST</code> (<code>R ~ 2500–5000</code>, high blue sensitivity) delivers deep absorption-line spectroscopy and kinematics.</p>
+            </div>
+            <div class="qa-item" id="talk-5-q3">
+              <div class="qa-q">Q3 (Alessandro Bressan, Xiaoting Fu, Participant): Decoupling high-mass vs. low-mass IMFs ("evolved massive stars vs. living low-mass stars"), rejuvenation, and mass-sensitivity weights?</div>
+              <p class="qa-a"><strong>Discussion Points:</strong> <strong>Prof. Bressan</strong> noted flat <code>[Mg/Fe]</code> plus falling <code>[Z/H]</code> disfavor assembling massive cores via low-metallicity dry mergers, and rapid early high-z enrichment implies a transition from early top-heavy to late metal-rich bottom-heavy IMFs. <strong>Xiaoting Fu</strong> summarized cleanly that <code>[Mg/Fe]</code> probes the historical IMF of long-dead massive stars (<code>&gt;8 M☉</code>), whereas NIR dwarf lines probe living low-mass main-sequence stars (<code>&lt;1 M☉</code>). Participants also discussed late weak rejuvenation (via <code>Hβ</code>) and clarifying whether <code>Na I</code>/FeH features weight primarily near the <code>~0.9 M☉</code> turn-off or <code>~0.1 M☉</code> M dwarfs.</p>
+            </div>
+            <div class="qa-item" id="talk-5-q4">
+              <div class="qa-q">Q4 (Participant, Prof. Bressan, Meng Gu, Xiaoting Fu): Solar-neighborhood library biases, molecular-band limitations, and a <code>LAMOST + Gaia</code> cool-dwarf library initiative?</div>
+              <p class="qa-a"><strong>Discussion Points:</strong> <code>MILES/E-IRTF</code> lack high-metallicity, high-<code>[α/Fe]</code> stars and ultra-cool dwarfs; <code>alf</code> combines <code>Na D</code>, <code>Na I 8190 Å</code>, <code>FeH</code>, and <code>Ca II</code> to mitigate <code>[Na/Fe]</code> degeneracy; <strong>Prof. Bressan</strong> noted theoretical atmospheres still struggle with cool-dwarf molecular bands, favoring narrow Lick indices. Participants discussed expanding empirical libraries with <code>LAMOST</code> (down to <code>15–16 mag</code>) cool dwarfs, with <strong>Xiaoting Fu cautioning against trusting automated pipeline <code>log g</code> values—recommending cross-calibration against <code>Gaia</code> parallaxes and CMDs instead</strong>.</p>
+            </div>
+            <div class="qa-item" id="talk-5-q5">
+              <div class="qa-q">Q5 (Participant): Why do individual strong lenses sometimes disagree with central slit SPS, and what are the prospects for joint optical + NIR photometric IMF constraints (CSST + Euclid/Roman)?</div>
+              <p class="qa-a"><strong>Meng Gu:</strong> Discrepancies stem mainly from aperture mismatches (Einstein radii far larger than nuclear slits) and recent rejuvenation. Gu noted ongoing plans to combine optical imaging with NIR photometry—highlighting <code>Roman K</code> band's superior cool-dwarf sensitivity over <code>Euclid H</code>—for joint non-parametric SFH + IMF inference, requiring strict cross-telescope PSF homogenization and aperture alignment.</p>
+            </div>
+          </div>
+        </details>
+      </article>
+
+      <div class="note-box" id="day1-closing">
+        <strong>Day 1 Synthesis Challenge (Participants &amp; Xiaoting Fu):</strong> For CSST's multi-band imaging (including <code>NUV/u</code>) paired with <code>R ~ 200</code> slitless spectra, stellar modelers and galaxy simulation groups jointly identified two priorities: (1) establish the <strong>minimal subset of robust stellar population observables</strong> resilient against line-broadening and model errors at <code>R ~ 200</code>; and (2) stress-test existing end-to-end mocks (Tang's China-VO <code>TNG50</code> mocks <a class="ref-link" href="#talk-3">Talk 3</a> and Han's <code>BayeSED3+CESS</code> catalog <a class="ref-link" href="#talk-4">Talk 4</a>) to delineate CSST's standalone capabilities versus where external spectroscopy/NIR photometry is essential.
+      </div>
+    </section>
+
+    <!-- 6. Day 2 AM -->
+    <section id="day2-am" aria-labelledby="day2-am-title">
+      <div class="section-heading">
+        <h2 id="day2-am-title">6. Day 2 Morning Session (November 11, 2026)</h2>
+        <span class="section-tag">09:30–12:00 · Chair: Xiaoting Fu</span>
+      </div>
+
+      <!-- Talk 6 -->
+      <article class="talk-card" id="talk-6">
+        <div class="talk-header">
+          <div>
+            <h3 class="talk-title">Talk 6: TRILEGAL and YBC: population synthesis and stellar magnitudes across redshifts</h3>
+            <p class="talk-speaker"><strong>Speaker:</strong> Yang Chen (Anhui University, AHU)</p>
+          </div>
+          <div class="talk-header-right">
+            <a class="back-link" href="#matrix">&uarr; Matrix</a>
+            <span class="talk-pill">Day 2 AM</span>
+          </div>
+        </div>
+
+        <h4>Summary of Main Content</h4>
+        <p>Building directly upon Day 1's <code>PARSEC</code> presentation (<a href="#talk-1">Talk 1</a>), Yang Chen presented the Galactic star-count population synthesis code <code>TRILEGAL</code> alongside the bolometric-correction library <code>YBC</code>, rotational <code>rYBC</code>, and high-z lensed-star extension <code>zYBC</code> tailored for CSST.</p>
+        <ul>
+          <li><strong>CSST Filter Updates &amp; <code>CSST MSC</code> All-Sky Mock Catalog</strong>: Contrasted the 2025 vs. 2026 CSST 9-filter transmission curves (<code>NUV,u,g,r,i,z,WB,WI,V</code>; <code>1.1 deg²</code> FOV, <code>17,500 deg²</code> survey, <code>0.15"</code> PSF, depths <code>~26 mag</code> with <code>NUV ~ 25.5</code> and <code>V ~ 23</code>). Built the all-sky <code>CSST MSC</code> with <code>TRILEGAL</code>, mapping low-latitude Galactic crowding limits (<code>g ~ 24 mag</code>) and presenting tests on open clusters, <code>M31 PHAT</code>, and the <code>LMC</code>.</li>
+          <li><strong><code>YBC</code> (<code>Chen et al. 2019</code>, <code>Y</code> for Yang Chen) &amp; <code>rYBC</code></strong>: Combines <code>ATLAS9/SYNTHE</code>, <code>PHOENIX</code>, <code>PoWR</code>, <code>Koester</code>, and <code>Rauch</code> spectral libraries with on-the-fly filter integration to compute <strong>non-linear extinction <code>A_λ</code> dependent on <code>T_eff</code> and <code>A_V</code></strong>. <code>rYBC</code> integrates local <code>(T_eff(θ), log g(θ))</code> spectra across visible latitude elements weighted by viewing inclination <code>μ</code>, successfully reproducing extended main-sequence turn-offs (eMSTOs) and split main sequences in star clusters.</li>
+          <li><strong><code>zYBC</code> for High-Redshift Lensed Single Stars</strong>: Separately treats cosmological <code>(1+z)</code> K-corrections, host-galaxy dust attenuation at <code>λ/(1+z)</code>, and Milky Way foreground extinction at observed <code>λ</code>. Demonstrates that UV-to-optical redshifting yields <strong>non-monotonic color–<code>T_eff</code> relations</strong> and strong <code>log g</code> separation—allowing tighter constraints on temperature and surface gravity when host spectroscopic redshifts are known.</li>
+        </ul>
+
+        <details class="qa-block" id="talk-6-qa" open>
+          <summary>Post-Talk Discussion &amp; Coffee-Break Notes (2 Q&amp;As + Coffee Break)</summary>
+          <div class="qa-content">
+            <div class="qa-item" id="talk-6-q1">
+              <div class="qa-q">Q1 (Xianzhong Zheng; Yang Chen, Xiaoting Fu, Prof. Bressan, Jing Tang): What genuinely new resolved-population science can CSST achieve beyond <code>HST PHAT</code> in old nearby galaxies like <code>M31</code>?</div>
+              <p class="qa-a"><strong>Combined Responses:</strong> (1) <strong>Yang Chen:</strong> CSST's <code>1.1 deg²</code> FOV seamlessly covers the entire <code>M31</code> disk and outer halo (vs. ~1/3 by <code>HST PHAT</code>), while multi-epoch revisits at <code>0.15"</code> enable internal stellar <strong>proper motions</strong>; (2) <strong>Xiaoting Fu:</strong> full <code>M31</code> coverage links stellar populations directly to newly discovered <strong><code>M31 H I</code> bubbles/cavities</strong> for feedback studies; (3) <strong>Prof. Bressan:</strong> avoiding RGB age-blending requires short-lived UV-bright <strong>blue-loop stars</strong> (<code>2000–3500 Å</code>) with well-determined <code>τ_He / τ_H</code> ratios to trace star-formation propagation via CSST's <code>NUV + u + g</code> imaging; (4) <strong>Jing Tang:</strong> highlighted refining blue-to-red supergiant models with Prof. Bressan, mapping full-galaxy spatially resolved SFHs, and delivering a <strong>homogeneous 9-band photometric system</strong> across large galaxy samples unlike archival HST's heterogeneous filter sets.</p>
+            </div>
+            <div class="qa-item" id="talk-6-q2">
+              <div class="qa-q">Q2 (Participant, Xiaoting Fu, Prof. Bressan): Boundary effects between stitched atmospheric libraries in <code>YBC</code>, <code>[α/Fe]</code> and helium extensions, and returning stitched 1D spectra?</div>
+              <p class="qa-a"><strong>Responses &amp; Action Plan:</strong> Residual low-mass main-sequence CMD offsets against <code>Gaia</code> persist across atmosphere transitions, implicating stellar interiors and outer boundary conditions. <strong>Xiaoting Fu</strong> noted PMO is computing <strong>helium-enriched tracks (<code>PARSEC P</code>)</strong> and emphasized needing wide-metallicity <strong><code>[α/Fe]</code>-enhanced <code>YBC</code></strong> tables as well as testing massive hot-star wind emission lines with CSST <code>NUV/u</code> + slitless spectra. <strong>Prof. Bressan proposed</strong> returning the stitched, aligned <strong>1D theoretical stellar spectra <code>F_λ</code></strong> directly from <code>YBC</code> for galaxy SPS users; Fu and Chen confirmed half of the underlying interface exists and agreed to complete and publish it.</p>
+            </div>
+            <div class="qa-item" id="talk-6-tea">
+              <div class="qa-q">Coffee-Break Technical Notes (Binary-Grid Gaps &amp; <code>rYBC</code> Approximation)</div>
+              <p class="qa-a">Participants discussed remaining gaps in massive binary sub-phases and Yang Chen detailed <code>rYBC</code>'s computational trade-off: for moderate rotation without extreme structural distortion, latitude elements of an oblate spheroid are interpolated from standard non-rotating 1D grids at local <code>(T_eff(θ), log g(θ))</code> and integrated weighted by projected area (<code>μ</code>).</p>
+            </div>
+          </div>
+        </details>
+      </article>
+
+      <!-- Talk 7 -->
+      <article class="talk-card" id="talk-7">
+        <div class="talk-header">
+          <div>
+            <h3 class="talk-title">Talk 7: The Star Formation History in Local Group Galaxies</h3>
+            <p class="talk-speaker"><strong>Speaker:</strong> Yi Ren (Qilu Normal University, QLNU)</p>
+          </div>
+          <div class="talk-header-right">
+            <a class="back-link" href="#matrix">&uarr; Matrix</a>
+            <span class="talk-pill">Day 2 AM</span>
+          </div>
+        </div>
+
+        <h4>Summary of Main Content</h4>
+        <p>Yi Ren presented an end-to-end near-infrared CMD-fitting framework featuring model-free foreground decontamination and 1:1 star-field image injection simulations, along with results for nine dwarf galaxies, <code>M31</code>, and expansion plans toward CSST and JWST.</p>
+        <ul>
+          <li><strong>Model-Free Foreground Removal &amp; Image-Level Simulation Pipeline (<code>Ren et al. 2021a,b; 2024</code>)</strong>: Exploits <code>H</code>-band <code>H₂O/CO</code> absorption in cool, high-gravity Milky Way dwarfs on the <code>UKIRT</code> <code>(J-H) vs. (H-K)</code> diagram to isolate extragalactic RSGs, RHeBs, and RGB stars (<code>10 Myr – 10 Gyr</code>) without Galactic structure models. Couples <code>PARSEC + COLIBRI</code> (silicate/carbonaceous AGB dust, <code>Kroupa</code> IMF, binaries) with measured image backgrounds and PSFs, injects synthetic catalogs into raw science frames through the identical photometry pipeline, and maximizes the Poisson likelihood ratio (PLR).</li>
+          <li><strong>Science Findings &amp; Space-Survey Prospects</strong>: Across nine Local Group dwarfs (<code>Khatamsar+2026, submitted</code>), quantified a ~2-dex SFR jump in <code>NGC 6822</code> over the past <code>~35 Myr</code> (consistent with H I tidal timescales and YSO SFRs); in <code>M31</code>, resolved a <strong><code>~450 Myr</code> rise → ~<code>50 Myr</code> plateau → decline</strong> SFH matching hydrodynamical simulations of a near head-on collision with <code>M32</code> and concentrated in the <code>10 kpc</code> ring. With CSST (<code>~0.15"</code>) and JWST, the team plans to push CMD-SFH fitting to <strong><code>~40 Mpc</code></strong> and construct a <strong>pre-computed mock CMD library</strong> leveraging space-based PSF stability.</li>
+        </ul>
+
+        <details class="qa-block" id="talk-7-qa" open>
+          <summary>Post-Talk Discussion &amp; Morning Wrap-up (7 Q&amp;As)</summary>
+          <div class="qa-content">
+            <div class="qa-item" id="talk-7-q1">
+              <div class="qa-q">Q1 (Prof. Ji Yang): What advantages does CMD fitting offer over alternative SFH methods, and what recent time resolution is achieved?</div>
+              <p class="qa-a"><strong>Yi Ren:</strong> Resolving individual stars yields lower parameter degeneracy and finer age resolution than integrated spectroscopy/SED fits; luminous RSGs give <code>~10–100 Myr</code> bins at young ages (<code>log t ≤ 7.0</code> step <code>0.02</code>), whereas faint old populations (~<code>10 Gyr</code>) require wider bins due to crowding and photometric errors.</p>
+            </div>
+            <div class="qa-item" id="talk-7-q2">
+              <div class="qa-q">Q2 (Xiaoting Fu): How are genuine SFH bursts distinguished from IMF slope variations, and can deeper CSST optical imaging break that degeneracy?</div>
+              <p class="qa-a"><strong>Yi Ren:</strong> Current shallow ground NIR surveys sample only bright evolved giants, forcing a fixed <code>Kroupa</code> IMF; deep CSST optical+NUV space imaging reaching low-mass main-sequence stars alongside luminous supergiants will enable simultaneous constraints on both SFH and IMF.</p>
+            </div>
+            <div class="qa-item" id="talk-7-q3">
+              <div class="qa-q">Q3 (Alessandro Bressan): Does <code>log(t)</code> binning visually suppress ancient star-formation peaks, and can CSST's IMF sensitivity be tested immediately?</div>
+              <p class="qa-a"><strong>Prof. Bressan (supported by Xiaoting Fu):</strong> Recommended (1) plotting <strong>cumulative stellar mass fractions</strong> alongside differential SFRs, and (2) running the existing star-field injection pipeline with CSST filter curves while manually varying input IMF parameters to quantify induced SFH biases—an immediately feasible methods paper from this workshop.</p>
+            </div>
+            <div class="qa-item" id="talk-7-q4">
+              <div class="qa-q">Q4 (Zhiyu Zhang, Prof. Bressan, Xiaoting Fu, Yi Ren): Stochastic sampling vs. <code>IGIMF</code>, implicit IMF assumptions in SFR tracers, chemical enrichment, and CSST <code>z/y</code> TRGB calibration?</div>
+              <p class="qa-a"><strong>Discussion Points:</strong> <strong>Zhiyu Zhang</strong> noted episodic dwarf-galaxy bursts could reflect a <code>top-light</code> IMF and implicit high-mass IMF assumptions in <code>Hα</code>/IR/UV tracers, advocating joint chemical-evolution constraints; <strong>Yi Ren</strong> noted accurate AMR inclusion requires <code>CSST/JWST</code> photometric precision and future <code>ELT</code> single-star spectroscopy. After confirming <code>M31/M33</code> 2D TRGB metallicity gradients were already incorporated, <strong>Prof. Bressan highlighted an immediate task:</strong> unlike metallicity-insensitive <code>2 µm</code> <code>K</code>-band TRGB calibrations (JWST), <strong>CSST cuts off at <code>z/y</code> (<code>~1 µm</code>)</strong>, requiring Yang Chen (<a href="#talk-6">Talk 6</a>) and Yi Ren to check TRGB and dusty AGB/carbon-star metallicity sensitivity in CSST <code>z/y</code> bands. Fu added the framework can also test circumstellar dust production differences across galaxies.</p>
+            </div>
+            <div class="qa-item" id="talk-7-q5">
+              <div class="qa-q">Q5 (Female Participant): How is the number/width of age bins chosen?</div>
+              <p class="qa-a"><strong>Response:</strong> Ren adapts bin widths (<code>0.02 / 0.05 / 0.1</code> in <code>log Age</code>) to photometric uncertainties to prevent overfitting while preserving real short bursts; <strong>Xiaoting Fu and Prof. Bressan</strong> noted the physical resolution limit corresponds to the evolutionary lifetime of the most massive observable stars in each age interval.</p>
+            </div>
+            <div class="qa-item" id="talk-7-q6">
+              <div class="qa-q">Q6 (Second Female Participant; Yi Ren &amp; Zhiyu Zhang): How to treat foreground/background molecular-cloud dust geometry in large disks, and how to distinguish stochastic sampling from <code>IGIMF</code> variations?</div>
+              <p class="qa-a"><strong>Responses:</strong> Ren noted spatially resolved pixel-averaged extinction maps derived from RGB stars do not yet separate stars in front of vs. behind clouds along a single sightline—an important future refinement. <strong>Zhiyu Zhang</strong> explained that under the integrated galactic IMF (<code>IGIMF</code>) framework, observed maximum stellar mass correlates tightly with embedded cluster mass, which is self-regulated by local SFR surface density; empirical <code>IGIMF</code> prescriptions are already compact enough to test directly in Ren's simulator.</p>
+            </div>
+            <div class="qa-item" id="talk-7-q7">
+              <div class="qa-q">Q7 (Morning Wrap-up Proposal — Alessandro Bressan &amp; Xiaoting Fu): Jointly benchmarking resolved CMDs vs. unresolved integrated light on the same nearby-galaxy field</div>
+              <p class="qa-a"><strong>Key Proposal:</strong> Resolved CMDs count individual stars directly, whereas unresolved galaxy spectrophotometry integrates all light—including faint unresolved populations. <strong>Prof. Bressan strongly advocated</strong> analyzing the exact same nearby-galaxy field with both methods in parallel (CMD star counting vs. total integrated photon fitting), and <strong>Xiaoting Fu</strong> endorsed Local Group galaxies as the ideal bridge between resolved and unresolved population science.</p>
+            </div>
+          </div>
+        </details>
+      </article>
+    </section>
+
+    <!-- 7. Day 2 PM & Closing -->
+    <section id="day2-pm" aria-labelledby="day2-pm-title">
+      <div class="section-heading">
+        <h2 id="day2-pm-title">7. Day 2 Afternoon Session &amp; Closing Remarks (November 11, 2026)</h2>
+        <span class="section-tag">13:55–17:30 · Chair: Xiaoting Fu</span>
+      </div>
+
+      <!-- Talk 8 -->
+      <article class="talk-card" id="talk-8">
+        <div class="talk-header">
+          <div>
+            <h3 class="talk-title">Talk 8: SFH Reconstruction with a Simulation-informed Prior and the Nature of Environmental Quenching</h3>
+            <p class="talk-speaker"><strong>Speaker:</strong> Zeyu Gao (PKU / KIAA) · <em>Related Work: Gao, Peng et al. 2025; Gao &amp; Peng 2026 in prep</em></p>
+          </div>
+          <div class="talk-header-right">
+            <a class="back-link" href="#matrix">&uarr; Matrix</a>
+            <span class="talk-pill">Day 2 PM</span>
+          </div>
+        </div>
+
+        <h4>Summary of Main Content</h4>
+        <p>Zeyu Gao presented a simulation-informed Bayesian SFH reconstruction framework recovering individual-galaxy SFHs, chemical enrichment histories (CEHs), and <code>M/L</code> from broadband optical photometry alone, applying it to test satellite environmental quenching mechanisms.</p>
+        <ul>
+          <li><strong>Overcoming Systematic Age Biases</strong>: Addressing outshining and prior biases—where parametric SFHs (<code>tau</code>/delayed-<code>tau</code>/lognormal/double power-law) systematically underestimate ages by ~<code>50%</code> and continuity non-parametric priors overestimate ages by ~<code>50%</code>—the method uses synthetic photometry from <code>IllustrisTNG</code> (<code>Nelson+18</code>: <code>FSPS + Padova + MILES</code> + nebular emission + dust) as a simulation-informed prior, inverting SFH/CEH posteriors solely from SDSS <code>ugriz</code> photometry, <code>spec-z</code>, and luminosity.</li>
+          <li><strong>Cross-Simulation &amp; Spectroscopic Validation</strong>: Achieves ~<code>0.2 dex</code> scatter and zero bias on <code>T50/T70/T90</code> in <code>TNG → TNG</code> tests and <code>0.3–0.4 dex</code> in cross-simulation <code>TNG ↔ EAGLE</code> blind tests; accurately forward-predicts held-out SDSS spectroscopic <strong><code>D_n(4000)</code> and <code>Hδ_A</code></strong> indices; and recovers smooth <code>MPA-JHU</code> central/satellite quenched fractions despite <code>TNG</code>'s unphysical AGN step at <code>log M* ~ 10.5</code>.</li>
+          <li><strong>Testing Continuous Suppression vs. Probabilistic Gating</strong>: Observed SDSS star-forming galaxies (<code>10^9–10^11 M☉</code>) display flat/weak environmental trends in <code>Hα</code> SFR and <code>T50</code> across local density <code>log(1+δ_5)</code>, strongly favoring <strong>probabilistic gating</strong>—gradual outer <code>H I</code> stripping while sustaining inner <code>H₂</code> and star formation until rapid pericenter ram-pressure stripping (RPS) or merger quenching.</li>
+        </ul>
+
+        <details class="qa-block" id="talk-8-qa" open>
+          <summary>Post-Talk Discussion &amp; Coffee-Break Exchange (5 Q&amp;As + Coffee Break)</summary>
+          <div class="qa-content">
+            <div class="qa-item" id="talk-8-q1">
+              <div class="qa-q">Q1 (Xiaoting Fu): Since <code>D_n(4000)</code> is directly observable with CSST—and CSST adds UV bands constraining recent SFH—has the method been tested on CSST mocks?</div>
+              <p class="qa-a"><strong>Zeyu Gao:</strong> Not yet tested on CSST mocks, and agreed this is a valuable next step.</p>
+            </div>
+            <div class="qa-item" id="talk-8-q2">
+              <div class="qa-q">Q2 (Alessandro Bressan &amp; CSST Slitless Mock Researcher): Suitability of <code>D4000</code> for CSST slitless resolution and direct mock-catalog synergy?</div>
+              <p class="qa-a"><strong>Discussion &amp; Collaboration:</strong> <strong>Prof. Bressan</strong> noted <code>D4000</code> is a continuum ratio insensitive to low spectral resolution (well matched to CSST slitless spectroscopy; <a href="#talk-4">Talk 4</a>) and probes <code>&gt;1 Gyr</code> populations, while noting binary UV flux and <code>[α/Fe]</code> opacity reductions lower <code>D4000</code>. A <strong>participating CSST slitless SPS mock researcher</strong> noted current slitless mocks still use simplified parametric <code>tau</code> SFHs and proposed feeding <strong>Zeyu Gao's realistic <code>TNG</code>-informed SFH/CEH library into CSST slitless mock catalogs</strong> to benchmark full-spectrum Bayesian recovery.</p>
+            </div>
+            <div class="qa-item" id="talk-8-q3">
+              <div class="qa-q">Q3 (Participant): How do analytical SFH priors (e.g., <code>Prospector</code> on <code>GAMA 1/V_max</code>) compare on the <code>Lilly–Madau</code> diagram?</div>
+              <p class="qa-a"><strong>Zeyu Gao:</strong> Highlighted work such as <code>Robotham (ProSpect)</code> demonstrating that jointly modeling physically consistent SFH and CEH priors is crucial for unbiased cosmic stellar mass accumulation curves.</p>
+            </div>
+            <div class="qa-item" id="talk-8-q4">
+              <div class="qa-q">Q4 (Alessandro Bressan vs. Zeyu Gao): Potential-well downsizing in ellipticals vs. environmental quenching?</div>
+              <p class="qa-a"><strong>Exchange:</strong> <strong>Prof. Bressan</strong> noted normalized differential Lick-index studies of ~40,000 passive ellipticals find ages driven by velocity dispersion/mass independent of <code>δ_5</code>. <strong>Zeyu Gao</strong> cited rising red fractions with <code>δ_5</code> (<code>Peng+10</code>) and showed backup slides proving that <strong>both continuous suppression and probabilistic gating yield flat <code>T50(δ)</code> relations among already-quenched galaxies</strong> due to progenitor mixing; thus <strong>star-forming galaxies</strong> provide the decisive discriminant.</p>
+            </div>
+            <div class="qa-item" id="talk-8-q5">
+              <div class="qa-q">Q5 (Participant): Old-age accuracy (<code>6–9 Gyr+</code>), mass dependence, and the cliff at <code>T50 &gt; ~11.5–12 Gyr</code>?</div>
+              <p class="qa-a"><strong>Response:</strong> Both speaker and Prof. Bressan agreed low-mass galaxies are most sensitive to cluster RPS while massive cores quench internally around <code>z ~ 2</code>. After checking cosmic-age vs. lookback-time axes, Gao attributed the <code>&gt;11.5–12 Gyr</code> drop to sparse <code>TNG</code> sampling and optical color saturation at ultra-old ages.</p>
+            </div>
+            <div class="qa-item" id="talk-8-tea">
+              <div class="qa-q">Coffee-Break Technical Discussion (Model-Dependence Boundary)</div>
+              <p class="qa-a">A participant pressed whether projecting observations onto <code>IllustrisTNG</code> templates prevents self-correction if <code>TNG</code> physics is biased. Gao explicitly acknowledged the conditional assumption that <code>TNG</code> spans a statistically reasonable prior manifold, with observational selection weighting data toward smooth empirical regimes; combining multiple cosmological simulations and adding CSST UV data were noted as natural extensions.</p>
+            </div>
+          </div>
+        </details>
+      </article>
+
+      <!-- Talk 9 -->
+      <article class="talk-card" id="talk-9">
+        <div class="talk-header">
+          <div>
+            <h3 class="talk-title">Talk 9: Stellar population inference with neural network model AISO</h3>
+            <p class="talk-speaker"><strong>Speaker:</strong> Zhen Wan (USTC) · <em>Full version on precision slides: <code>AISO 100</code></em></p>
+          </div>
+          <div class="talk-header-right">
+            <a class="back-link" href="#matrix">&uarr; Matrix</a>
+            <span class="talk-pill">Day 2 PM</span>
+          </div>
+        </div>
+
+        <h4>Summary of Main Content</h4>
+        <p>To overcome MCMC bottlenecks in billion-star surveys, Zhen Wan introduced <code>AISO 100</code>, a Fourier-encoded neural network surrogate trained on <code>PARSEC</code> isochrones that predicts multi-band photometry at microsecond-per-star speeds with millimagnitude precision.</p>
+        <ul>
+          <li><strong>Architecture &amp; Benchmarks</strong>: Three separate <strong>Fourier encoders</strong> transform <code>[M/H]</code>, <code>log Age</code>, and <code>M_ini</code> before fusion into multi-task heads predicting <strong>106 survey passbands simultaneously (including CSST, Gaia, HST, JWST, LSST, Euclid, Roman, SDSS)</strong>, physical parameters (<code>log L, log Teff, log g</code>), and evolutionary phases (excluding extreme sub-grid transients like He-flash and late E-AGB where <code>ΔM_ini ~ 10^-5–10^-6 M☉</code>). Runs at <strong><code>27,000+ eval/s</code> (median <code>2.4 µs/star</code>) on an <code>A800</code> GPU</strong> (~15× slower, ~<code>500 stars/s</code>, on single-core CPU), achieving <code>~2–3 mmag</code> median residuals (<code>MS</code> <code>0.96 mmag</code>, <code>98.80%</code> recall; <code>RGB</code> <code>2.02 mmag</code>; overall bias <code>&lt; 10 mmag</code>) and recovering mock <code>Gaia</code> cluster parameters within <code>1.99×10^-3 dex</code> in <code>log10 Age</code> and <code>1.86×10^-3 dex</code> in <code>[M/H]</code>.</li>
+          <li><strong>Three Applications</strong>: (1) Continuous multi-population <code>LMC Gaia</code> mock synthesis generating <code>100,000</code> stars in ~<code>5 s</code>; (2) Star-by-star 22-band <code>HST</code> SED fitting of <code>ω Cen (NGC 5139)</code> resolving multiple metallicity subpopulations, yielding <strong><code>Δ[M/H]_rms = 0.15</code></strong> against <code>MUSE</code> spectra alongside a <strong><code>+0.30 dex</code> offset</strong> quantitatively attributable to missing <code>[α/Fe] ~ +0.3 dex</code> in standard solar-scaled <code>PARSEC</code> grids; and (3) Hierarchical Bayesian modeling of heavily differentially reddened Galactic Center open clusters incorporating <strong>Yang Chen's temperature-dependent non-linear extinction law</strong> (<a href="#talk-6">Talk 6</a>), deriving <strong><code>R_V = 2.7</code></strong>, a crisp de-reddened CMD, and a smooth <strong>2D dust extinction map</strong> (paper submitted).</li>
+        </ul>
+
+        <details class="qa-block" id="talk-9-qa" open>
+          <summary>Post-Talk Discussion (4 Q&amp;As)</summary>
+          <div class="qa-content">
+            <div class="qa-item" id="talk-9-q1">
+              <div class="qa-q">Q1 (Ruizheng Jiang): Why are Fourier encoders necessary?</div>
+              <p class="qa-a"><strong>Zhen Wan:</strong> Standard MLPs suffer from low-frequency spectral bias and struggle to fit both smooth main-sequence evolution and steep high-frequency transitions near the RGB tip and He flash simultaneously; multi-frequency Fourier mappings resolve all evolutionary scales cleanly.</p>
+            </div>
+            <div class="qa-item" id="talk-9-q2">
+              <div class="qa-q">Q2 (Alessandro Bressan): Can <code>AISO</code> train directly on ~50 evolutionary tracks instead of pre-interpolated isochrones, and how are emulation vs. observational errors separated?</div>
+              <p class="qa-a"><strong>Zhen Wan:</strong> <code>AISO</code> strictly interpolates within <code>PARSEC</code> bounds (no extrapolation) and agreed direct track training is promising for future versions. The internal ~<code>2–3 mmag</code> surrogate error lies well below typical survey photometric systematics.</p>
+            </div>
+            <div class="qa-item" id="talk-9-q3">
+              <div class="qa-q">Q3 (Xiaoting Fu): Does <code>AISO</code> predict magnitudes directly or via <code>(T_eff, log g)</code>? Is the <code>RGB bump</code> over-smoothed, and what about <code>[α/Fe]</code>, <code>Y</code>, and rotation?</div>
+              <p class="qa-a"><strong>Zhen Wan &amp; Xiaoting Fu:</strong> Wan confirmed direct prediction of all 106 band magnitudes (relying on Yang Chen's <code>YBC</code> tables, <a href="#talk-6">Talk 6</a>) and agreed to inspect <strong>RGB bump</strong> sharpness specifically, as it acts as a physical clock for overshooting and H-burning timescales. Fu noted that in multi-population clusters like <code>ω Cen</code> (&ge;5 He/metallicity groups), omitting <code>[α/Fe]</code> and <code>Y</code> risks "better numerical fits giving systematically biased physical parameters," urging inclusion of helium-enriched, <code>α</code>-enhanced, and rotating grids next.</p>
+            </div>
+            <div class="qa-item" id="talk-9-q4">
+              <div class="qa-q">Q4 (Mingjie Jian): What is the laptop CPU runtime, and recommendation to use <code>log(remaining time)</code> for fast late stages?</div>
+              <p class="qa-a"><strong>Technical Recommendation:</strong> Wan reported ~15× slower CPU inference (~<code>500 stars/s</code>). Jian endorsed Fourier encoding from neural-network spectral fitting experience and recommended adopting a published track-NN parameterization—<strong>replacing <code>log(age)</code> with logarithmic remaining lifetime <code>log(remaining time)</code></strong>—to stretch out rapid late stages (He flash, RGB tip, E-AGB). Wan welcomed the idea for immediate testing.</p>
+            </div>
+          </div>
+        </details>
+      </article>
+
+      <!-- Talk 10 -->
+      <article class="talk-card" id="talk-10">
+        <div class="talk-header">
+          <div>
+            <h3 class="talk-title">Talk 10: From Common Envelope to Luminous Red Novae</h3>
+            <p class="talk-speaker"><strong>Speaker:</strong> Zhuo Chen (Institute for Advanced Study, Tsinghua University)</p>
+          </div>
+          <div class="talk-header-right">
+            <a class="back-link" href="#matrix">&uarr; Matrix</a>
+            <span class="talk-pill">Day 2 PM</span>
+          </div>
+        </div>
+
+        <h4>Summary of Main Content</h4>
+        <p>Zhuo Chen connected binary common-envelope evolution (CEE) to luminous red novae (LRNe) through multi-epoch observations of <code>V1309 Sco</code>, <code>AT 2019zhd</code>, and M31's <code>AT 2025abao</code> (<code>WFST + NEOWISE</code>, Nov 2025 outburst) alongside 1D radiation-hydrodynamical (<code>Guangqi</code>), <code>RADMC-3D</code>, and <code>MESA</code> modeling.</p>
+        <ul>
+          <li><strong>Stellar Mergers vs. Full CE Ejection</strong>: LRNe span four orders of magnitude between novae and supernovae over <code>20–400 days</code>. Beyond the canonical MS merger <code>V1309 Sco</code> (~<code>1.5 M☉</code> total), 1D light-curve modeling of <code>AT 2019zhd</code> yields a ~<code>6 M☉</code> progenitor with only ~<code>0.04 M☉</code> ejecta, confirming a merger outcome. For <code>AT 2025abao</code> in M31, archival data trace a <code>7 ± 2 M☉</code> AGB progenitor (2004–2010), an ~<strong>8-year MIR precursor brightening</strong>, a sharp <strong>pre-outburst optical dip</strong>, and cooling Nov 2025 outburst SEDs.</li>
+          <li><strong>Three-Stage Physical Picture</strong>: (1) <strong>AGB wind-RLOF &amp; orbital bifurcation</strong>: companion gravity focuses dusty AGB winds into an equatorial disk/shield (<code>~30%</code> accretion producing <code>CEMP-s / Ba</code> stars) and explains <code>Gaia DR3</code> period bimodality around <code>~600–700 d</code>; (2) <strong>Drag-in-the-wind precursor &amp; plunge-in dip</strong>: <code>BHL</code> gravitational drag powers <code>~22,000 L☉</code> precursors, followed by optical dimming when radiative/convective diffusion lags upon deep envelope plunge, with <code>MESA</code> (~<code>1.1 M☉</code> loss) matching Bayesian <code>Guangqi</code> fits (<code>1.29×10^45 erg</code>, ~<code>0.92 M☉</code> ejecta, <code>~60%</code> unbound); (3) <strong><code>H⁻</code> radiation-pressure acceleration</strong>: inside the H recombination front (<code>~6000 → 3000 K</code>), bound-free/free-free and <code>H⁻</code> opacities exceed Thomson scattering by <code>&gt;20×</code> (up to <code>10^3–10^4×</code> in inner ionized shells), slashing the local Eddington limit and accelerating ejecta above the sound speed, while cooler outer neutral gas (<code>T &lt; 3000 K</code>) shows <code>TiO/VO</code> bands. Gray <code>H⁻</code> <code>Guangqi + RADMC-3D</code> models closely reproduce observed SEDs at <code>t = 20, 50.6, 76.2 d</code> (cooling from ~<code>5000 K</code> to ~<code>3900 K</code>).</li>
+          <li><strong>Survey Outlook</strong>: Combining <strong>CSST + WFST (as well as <code>LSST + Roman</code>)</strong> deep imaging and long-baseline monitoring will enable systematic discovery of LRN progenitors and multi-year precursors.</li>
+        </ul>
+
+        <details class="qa-block" id="talk-10-qa" open>
+          <summary>Post-Talk Discussion (2 Q&amp;As)</summary>
+          <div class="qa-content">
+            <div class="qa-item" id="talk-10-q1">
+              <div class="qa-q">Q1 (Alessandro Bressan): How does nearly isotropic radiation in optically thick ejecta drive net outward acceleration, and how does the recombination front differ from an interstellar <code>Strömgren</code> sphere / <code>H II</code> region?</div>
+              <p class="qa-a"><strong>Zhuo Chen:</strong> (1) Supersonic shock propagation (<code>v &gt; c_s</code>) suppresses convective energy transport, forcing outward radiative diffusion across the steep <code>H⁻</code> opacity gradient so <code>P_rad / P_grav &gt; 1</code> (<code>R_pe / R_H^- = 1.6</code>); (2) Expanding CE ejecta reach densities of <strong><code>~10^13 cm^-3</code></strong>—8–9 orders of magnitude denser than ISM <code>H II</code> regions (<code>10^4–10^5 cm^-3</code>)—maintaining <strong>near-LTE ionization/recombination</strong> without requiring nebular Case B approximations (except non-gray <code>TiO/VO</code> absorption in cool outer flows).</p>
+            </div>
+            <div class="qa-item" id="talk-10-q2">
+              <div class="qa-q">Q2 (Xiaoting Fu): How frequent are LRNe in stellar populations, and can standard integrated SSP modeling neglect them?</div>
+              <p class="qa-a"><strong>Zhuo Chen:</strong> LRN outbursts occur at ~<strong><code>~1/yr</code> in M31</strong>, making transient outburst photons negligible for integrated SSP light; however, contact-binary mergers along the <code>V1309 Sco</code> channel continually produce <strong>blue stragglers</strong>, which remain non-negligible in CSST resolved star-cluster CMDs.</p>
+            </div>
+          </div>
+        </details>
+      </article>
+
+      <!-- Closing Remarks -->
+      <div class="session-banner" id="day2-closing">
+        <h3>Closing Remarks</h3>
+        <span class="session-meta">Speaker: Xiaoting Fu (Workshop Chair)</span>
+      </div>
+
+      <div class="talk-card">
+        <p>Workshop organizer <strong>Xiaoting Fu</strong> thanked all speakers and participants for their two days of contributions, noting that the meeting effectively connected resolved nearby stellar populations, unresolved extragalactic populations, single/binary stellar physics, SFH reconstruction, and high-speed neural-network inference toward coordinated CSST preparations and future survey science. Following the workshop, the organizers will compile the minutes and circulate a concise summary to all participants, encouraging early-career researchers to draw upon the deep physical intuition of senior experts such as Prof. Alessandro Bressan and collaborate across Galactic, Local Group, and high-redshift subfields ahead of CSST's science operations.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>Workshop on Stellar Population Studies and Scientific Opportunities with CSST · PMO, CAS</span>
+    <span>Compiled from full workshop audio &amp; slide recordings (Nov. 10–11, 2026)</span>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('toggle-all-qa');
+      var blocks = Array.prototype.slice.call(document.querySelectorAll('details.qa-block'));
+      var allOpen = true;
+      if (btn) {
+        btn.addEventListener('click', function () {
+          allOpen = !allOpen;
+          blocks.forEach(function (d) { d.open = allOpen; });
+          btn.textContent = allOpen ? 'Collapse All Discussions' : 'Expand All Discussions';
+        });
+      }
+
+      function ensureTargetVisible(hash) {
+        if (!hash || hash.length < 2) return;
+        var target = document.getElementById(hash.slice(1));
+        if (!target) return;
+        var parentDetails = target.closest('details');
+        if (parentDetails && !parentDetails.open) {
+          parentDetails.open = true;
+        }
+      }
+
+      document.addEventListener('click', function (e) {
+        var link = e.target.closest('a[href^="#"]');
+        if (!link) return;
+        ensureTargetVisible(link.getAttribute('href'));
+      });
+
+      if (window.location.hash) {
+        ensureTargetVisible(window.location.hash);
+      }
+    })();
+  </script>
+</body>
+</html>
